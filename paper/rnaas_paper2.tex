@@ -1,0 +1,50 @@
+\documentclass[RNAAS]{aastex631}
+
+\usepackage{amsmath}
+
+\shorttitle{Two Extragalactic X-Ray Occultations in 5XMM-DR15}
+\shortauthors{Charriez}
+
+\begin{document}
+
+\title{Two Unreported Extragalactic X-Ray Occultations in 5XMM-DR15: A Multi-Mission Eclipsing ULX in NGC 4449 and a One-Off Double-Trough Event in NGC 2403}
+
+\author{Raphael Charriez}
+\affiliation{Independent Researcher}
+
+\begin{abstract}
+We report a blind, three-camera (\texttt{PN}, \texttt{MOS1}, \texttt{MOS2}) search for extragalactic X-ray occultations across 1,281 imaging-mode \texttt{5XMM-DR15} observations using count-level Poisson rebinning that retains exposed zero-count bins. Beyond recovering known eclipsers and dippers (NGC\,55\,ULX, IC\,10\,X-1, NGC\,247\,ULX-1, NGC\,300\,X-1, M94\,ULX, M51\,ULX-7, and four QPEs), we identify two unreported occultations verified against flat same-CCD siblings and \textit{Chandra} data. \texttt{5XMM J122817.8+440633} (NGC\,4449\,X5, $4.2\,\mathrm{Mpc}$) shows a $10.7\,\mathrm{ks}$ eclipse ($\Delta\chi^2=736.6$, $78\text{--}83\%$ drop over $1\text{--}12\,\mathrm{keV}$) on 2018 May 12 and an $87.2\%$ hard-band egress in \textit{Chandra} ObsID~10875 (2009 March 7), retaining $\sim 61\%$ soft flux within $<50\,\mathrm{pc}$. \texttt{5XMM J073655.6+653540} (NGC\,2403, $3.2\,\mathrm{Mpc}$) was steady for 20\,yr (13 epochs) before a one-off achromatic double-trough occultation ($\Delta\chi^2=671.8$) on 2021 April 23.
+\end{abstract}
+
+\keywords{X-ray binary stars (1811) --- Ultraluminous x-ray sources (2164) --- Eclipsing binary stars (444) --- Time domain astronomy (2109)}
+
+\section{Introduction}
+Sharp downward occultations in extragalactic X-ray binaries (XRBs) and ultraluminous X-ray sources (ULXs) probe orbital inclinations, compact-source sizes, optically thick winds, and substellar transiting candidates such as \texttt{M51-ULS-1b} \citep{Urquhart2016,DiStefano2021}. Earlier archival searches \citep[e.g.,][]{Stobbart2004,Lin2013,Urquhart2016} predated recent \textit{XMM-Newton} releases such as \texttt{5XMM-DR15} \citep{Webb2020}, leaving newer imaging observations under-explored for $0.3\text{--}10\,\mathrm{ks}$ multi-camera eclipses.
+
+\section{Three-Camera Poisson-Count Dip Search}
+We queried ESA XSA \texttt{5XMM-DR15} (\texttt{xsa.v\_epic\_source\_cat}) for clean imaging-mode exposures (\texttt{PrimeFullWindow}, \texttt{PrimeFullWindowExtended}, or \texttt{PrimeLargeWindow}; \texttt{pn\_maskfrac}$\ge 0.80$, \texttt{sum\_flag}$\le 1$, \texttt{pn\_ontime}$\ge 12\,\mathrm{ks}$, \texttt{pn\_cts}$\le 2.5\times 10^5$), constructing three queues: (1) 574 observations of 375 extragalactic XRBs/ULXs (\texttt{classx\_prob\_extragal\_xrb}$\ge 0.40$, including steady epochs; \citealt{Tranin2022}), (2) 510 high-latitude ($|b|\ge 20^\circ$) bright variables, and (3) 197 additional off-nuclear ($4''\le r\le 1.5 R_{25}$, \texttt{pn\_cts}$\ge 250$) variables in $d\le 40\,\mathrm{Mpc}$ \texttt{HECATE} galaxies \citep{Kovlakas2021}.
+
+For each source we streamed PPS \texttt{X000SRCTSR} files across \texttt{PN}, \texttt{MOS1}, and \texttt{MOS2}. Native $1.46\,\mathrm{s}$ \texttt{PN} bins inside deep eclipses often record zero photons (\texttt{RATE}=0, \texttt{ERROR}=0) while remaining fully exposed (\texttt{FRACEXP}$\ge 0.80$); discarding \texttt{ERROR}=0 bins deletes eclipse bottoms and biases depths low. We retained all valid exposed bins (\texttt{ERROR}$\ge 0$, \texttt{FRACEXP}$\ge 0.80$), rebinned exposure-weighted counts onto $100\,\mathrm{s}$ and $250\,\mathrm{s}$ grids before applying a $3\times$ median \texttt{BACKV} flare veto, and enforced a Gehrels Poisson variance floor. Candidate dips ($W\in[0.3,9.6]\,\mathrm{ks}$) required flanking pre/post baselines, $\ge 50\%$ ($\ge 5\sigma$) \texttt{PN} drop, and simultaneous $\ge 35\%$ ($\ge 3\sigma$) confirmation in \texttt{M1} and/or \texttt{M2}.
+
+Blind controls passed prior to scanning, recovering NGC\,55\,ULX (\texttt{0028740201}: 3-camera $51\text{--}54\%$ dip, $11.7\sigma$) and \texttt{XTE J1710-281} ($97.2\%$ eclipse, $60.6\sigma$) with zero false positives across 5,397 windows on steady M51 controls. Across 1,266 processed observations ($98.8\%$), we blindly recovered NGC\,247\,ULX-1, NGC\,300\,X-1, IC\,10\,X-1, NGC\,253\,X-1, M94\,ULX \citep{Lin2013}, M31 dipping LMXB \texttt{J004232.1+411314}, M51\,ULX-7, and four QPEs (\texttt{eRO-QPE1/2/4}, \texttt{RX J1301.9+2747}; \citealt{Arcodia2024}). Vetting against Gaia DR3, MilliQuas, Ritter \& Kolb CVs, Pan-STARRS DR1, CatWISE2020 (\dataset[10.26131/IRSA551]{https://doi.org/10.26131/IRSA551}), NED (\dataset[10.26132/NED1]{https://doi.org/10.26132/NED1}), \textit{Chandra} CSC\,2.1 \citep{Evans2024}, and VizieR \texttt{J/MNRAS/537/931} \citep{Dillmann2025} yielded two unreported extragalactic occultations. Code and audits are archived on Zenodo (\dataset[10.5281/zenodo.25418321]{https://doi.org/10.5281/zenodo.25418321}).
+
+\section{Two Unreported Extragalactic Occultations}
+\textbf{1. Multi-Mission Eclipsing ULX in NGC\,4449 (\texttt{5XMM J122817.8+440633} / \texttt{2CXO J122817.8+440634}):}
+This isolated \textit{Chandra} point source in NGC\,4449 ($d=4.2\,\mathrm{Mpc}$, $L_X\approx 1.1\times 10^{39}\,\mathrm{erg\,s^{-1}}$, \texttt{extent\_code}=0; \citealt{Summers2003}) sits in a starburst cluster (PS1 $g=17.42$, CatWISE $W1-W2=+0.11$, zero Gaia parallax/PM). In \textit{XMM-Newton} \texttt{0824450801} (2018 May 12), after $63.8\,\mathrm{ks}$ of steady flux, all three cameras (\texttt{maskfrac}$=98.2\text{--}98.8\%$) recorded a symmetric trapezoidal eclipse at 16:30:17\,UTC ($T_{\mathrm{tot}}=10.7\,\mathrm{ks}$, $T_{\mathrm{flat}}=4.8\,\mathrm{ks}$, $T_{\mathrm{ing/eg}}=3.0\,\mathrm{ks}$, $\Delta\chi^2=736.6$; Figure~\ref{fig:eclipses}A), while four bright same-CCD siblings stayed flat ($-2.2\%$ to $+8.1\%$). Core \texttt{PN} depths show a flat $78\text{--}83\%$ eclipse across $1\text{--}12\,\mathrm{keV}$ ($1\text{--}2$: $78.3\pm 3.5\%$; $2\text{--}4.5$: $82.5\pm 4.2\%$; $4.5\text{--}12$: $81.5\pm 6.9\%$), whereas $0.5\text{--}1.0\,\mathrm{keV}$ dropped only $35.3\pm 7.4\%$.
+
+Raw \textit{Chandra} \texttt{ObsID 10875} events (2009 March 7; unbroken $60.1\,\mathrm{ks}$ GTI, ACIS-S3 chip rate flat to $1\%$, sibling \texttt{J122809} flat; \texttt{CSC 2.1} $P_{\mathrm{var}}=1.000$) reveal an independent eclipse egress in the first $6\,\mathrm{ks}$ (Figure~\ref{fig:eclipses}B). Even inside a $2.5''$ ($50\,\mathrm{pc}$) aperture (background $<0.62$ counts), $2\text{--}7\,\mathrm{keV}$ dropped $87.2\%$ and $1.2\text{--}2.0\,\mathrm{keV}$ dropped $74.5\%$, while $0.5\text{--}1.2\,\mathrm{keV}$ dropped only $39.3\%$ ($20$ counts vs.\ $0.62$ background; Figure~\ref{fig:eclipses}D). Thus the un-eclipsed soft emission originates within $<50\,\mathrm{pc}$ of the ULX (photoionized wind/scattered halo or ULX nebula), while the compact $>1.2\,\mathrm{keV}$ accretor undergoes repeated geometric eclipses.
+
+\textbf{2. One-Off Double-Trough Occultation in NGC\,2403 (\texttt{5XMM J073655.6+653540} / \texttt{2CXO J073655.5+653540}):}
+This XRB/near-ULX in NGC\,2403 ($d=3.2\,\mathrm{Mpc}$, $L_X\approx 6\text{--}10\times 10^{38}\,\mathrm{erg\,s^{-1}}$; zero foreground Gaia/PS1/CatWISE matches $<2''$) was steady across all 5 \textit{Chandra} epochs (2001--2004; $P_{\mathrm{var}}=0.02\text{--}0.03$) and 8 other \textit{XMM-Newton} epochs ($>120\,\mathrm{ks}$, 2003--2021; $P_{\chi^2}=0.35\text{--}0.65$). In \texttt{0870870801} (2021 April 23, \texttt{sum\_flag}=0; \citealt{Luangtip2024}), all three cameras (\texttt{maskfrac}$=97.6\text{--}99.2\%$) caught a double-trough occultation ($\Delta\chi^2=671.8$, $T_{\mathrm{tot}}\approx 8.6\,\mathrm{ks}$; Figure~\ref{fig:eclipses}C): a $1.74\,\mathrm{ks}$ primary trough ($80\%$ avg, $95\%$ min to $0.06\pm 0.08$), a $0.88\,\mathrm{ks}$ central recovery ($72\%$), and a $1.48\,\mathrm{ks}$ secondary trough ($52\text{--}75\%$), while sibling NGC\,2403\,X-1 stayed flat ($-0.3\%$) and \texttt{BACKV} stayed flat ($0.010\text{--}0.012\,\mathrm{ct\,s^{-1}}$). The primary core is statistically achromatic across $0.2\text{--}12\,\mathrm{keV}$ ($61\pm 12\%$, $57\pm 6\%$, $67\pm 5\%$, $58\pm 7\%$, $34\pm 19\%$; Figure~\ref{fig:eclipses}D), with mild ($\sim 1.5\sigma$) hardening in the recovery and secondary trough, favoring a long-period structured opaque transit or Compton-thick clumpy wind.
+
+\begin{figure}[ht!]
+\centering
+\includegraphics[width=0.98\textwidth]{fig1_extragalactic_eclipses.png}
+\caption{Multi-mission occultation forensics. (A) NGC\,4449\,X5 3-camera \textit{XMM-Newton} eclipse (2018 May 12) with trapezoid fit and flat sibling \texttt{J122809}. (B) Independent \textit{Chandra} ObsID~10875 ($0.5''$ PSF, 2009 March 7) hard ($87.2\%$) vs.\ soft ($39.3\%$) eclipse egress. (C) NGC\,2403 \texttt{J073655} one-off 3-camera double-trough occultation (2021 April 23) with flat sibling NGC\,2403\,X-1. (D) Multi-band core eclipse depth comparison across \textit{XMM-Newton} and \textit{Chandra}.}
+\label{fig:eclipses}
+\end{figure}
+
+\bibliography{references}{}
+\bibliographystyle{aasjournal}
+
+\end{document}

@@ -1,0 +1,377 @@
+{
+  "NGC2403_J073655": {
+    "target": {
+      "id": "NGC2403_J073655",
+      "iauname": "5XMM J073655.6+653540",
+      "cxo_name": "2CXO J073655.5+653540",
+      "host": "NGC 2403",
+      "dist_mpc": 3.2,
+      "ra_cxo": 114.231665,
+      "dec_cxo": 65.59457,
+      "dip_obs": "0870870801",
+      "dip_src": 3,
+      "dip_t0": 735529403.4,
+      "dip_w": 4800.0
+    },
+    "chandra": {
+      "master": [],
+      "observations": [],
+      "master_err": "CSC21 err rc=56: b''"
+    },
+    "xmm_epochs": [
+      {
+        "obs_id": "0150651101",
+        "pps_srcnum": 4,
+        "utc_date": null,
+        "pn_ontime_ks": 1.19,
+        "pn_cts": 36.1,
+        "ep_flux": 2.390019605835736e-13,
+        "var_flag": "false",
+        "chi2prob": 0.300675809383392
+      },
+      {
+        "obs_id": "0150651201",
+        "pps_srcnum": 4,
+        "utc_date": null,
+        "pn_ontime_ks": 1.84,
+        "pn_cts": 445.8,
+        "ep_flux": 8.643514506564975e-13,
+        "var_flag": "false",
+        "chi2prob": 0.353094339370728,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0164560901",
+        "pps_srcnum": 2,
+        "utc_date": null,
+        "pn_ontime_ks": 55.99,
+        "pn_cts": 5995.5,
+        "ep_flux": 5.495474409734913e-13,
+        "var_flag": "false",
+        "chi2prob": 0.579346060752869,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0729560901",
+        "pps_srcnum": 2,
+        "utc_date": null,
+        "pn_ontime_ks": 1.05,
+        "pn_cts": 199.2,
+        "ep_flux": 5.763806315908782e-13,
+        "var_flag": "false",
+        "chi2prob": 0.297343492507935,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0870870201",
+        "pps_srcnum": 3,
+        "utc_date": null,
+        "pn_ontime_ks": 8.45,
+        "pn_cts": 976.4,
+        "ep_flux": 4.5299145836306953e-13,
+        "var_flag": "false",
+        "chi2prob": 0.633234858512878,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0870870301",
+        "pps_srcnum": 3,
+        "utc_date": null,
+        "pn_ontime_ks": 7.06,
+        "pn_cts": 663.8,
+        "ep_flux": 2.9278722458656037e-13,
+        "var_flag": "false",
+        "chi2prob": 0.0203176978975534,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0870870401",
+        "pps_srcnum": 2,
+        "utc_date": null,
+        "pn_ontime_ks": 22.22,
+        "pn_cts": 2340.2,
+        "ep_flux": 6.349570934142956e-13,
+        "var_flag": "false",
+        "chi2prob": 0.653519153594971,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0870870501",
+        "pps_srcnum": 2,
+        "utc_date": null,
+        "pn_ontime_ks": 21.48,
+        "pn_cts": 2145.0,
+        "ep_flux": 6.438309087253291e-13,
+        "var_flag": "false",
+        "chi2prob": 0.474020302295685,
+        "srctsr_err": "No PN SRCTSR product in archive"
+      },
+      {
+        "obs_id": "0870870801",
+        "pps_srcnum": 3,
+        "utc_date": null,
+        "pn_ontime_ks": 21.75,
+        "pn_cts": 2295.3,
+        "ep_flux": 4.77299135544923e-13,
+        "var_flag": "true",
+        "chi2prob": 2.31648642502541e-18,
+        "n_strict_dips": 1,
+        "n_relaxed_dips": 1,
+        "best_relaxed": {
+          "t_start": 735529403.37,
+          "duration": 4800.0,
+          "grid": 100.0,
+          "depth_pn": 0.5248,
+          "sigma_pn": 8.1,
+          "n_cams": 3,
+          "confirming_mos": {
+            "M1": [
+              0.5191,
+              5.05
+            ],
+            "M2": [
+              0.5617,
+              5.54
+            ]
+          },
+          "best_mos": "M2",
+          "depth_mos": 0.5617,
+          "sigma_mos": 5.54,
+          "r_pre": 0.11326,
+          "r_post": 0.10348,
+          "r_dip": 0.04917,
+          "med_out": 0.11161,
+          "sigma_out_rms": 0.3648,
+          "Z_red": 1.57,
+          "fracexp_min": 0.8,
+          "backv_ratio_max": 2.164,
+          "depth_soft": 0.5374,
+          "depth_hard": 0.4956,
+          "HR_base": -0.3966,
+          "HR_dip": -0.3595,
+          "delta_HR": 0.0371,
+          "err_delta_HR": 0.0908
+        }
+      }
+    ],
+    "occultation_fit": {
+      "mid_eclipse_utc": "2021-04-23 02:14:45",
+      "t_mid_met": 735531285.34,
+      "baseline": 0.9263,
+      "depth_trapezoid": 0.6469,
+      "dur_total_s": 8622.0,
+      "dur_flat_s": 5286.1,
+      "dur_ingress_egress_s": 1668.0,
+      "chi2_const": 785.84,
+      "chi2_trap": 114.08,
+      "dof_trap": 63,
+      "delta_chi2": 671.76,
+      "core_5band": {
+        "0.2-0.5": {
+          "out_cts": 65.6,
+          "core_cts": 13.2,
+          "out_rate": 0.00811,
+          "core_rate": 0.00316,
+          "depth": 0.6105,
+          "err_depth": 0.1173
+        },
+        "0.5-1.0": {
+          "out_cts": 254.6,
+          "core_cts": 57.3,
+          "out_rate": 0.03148,
+          "core_rate": 0.01365,
+          "depth": 0.5663,
+          "err_depth": 0.0634
+        },
+        "1.0-2.0": {
+          "out_cts": 361.3,
+          "core_cts": 62.8,
+          "out_rate": 0.04467,
+          "core_rate": 0.01497,
+          "depth": 0.6649,
+          "err_depth": 0.0458
+        },
+        "2.0-4.5": {
+          "out_cts": 207.7,
+          "core_cts": 45.3,
+          "out_rate": 0.02568,
+          "core_rate": 0.01081,
+          "depth": 0.579,
+          "err_depth": 0.069
+        },
+        "4.5-12.0": {
+          "out_cts": 50.2,
+          "core_cts": 17.2,
+          "out_rate": 0.0062,
+          "core_rate": 0.0041,
+          "depth": 0.3384,
+          "err_depth": 0.1848
+        }
+      },
+      "forensic_png": "data/xcube/lead1_xmm_dips/deep_forensics/NGC2403_J073655_deep_forensics.png"
+    }
+  },
+  "NGC4449_J122817": {
+    "target": {
+      "id": "NGC4449_J122817",
+      "iauname": "5XMM J122817.8+440633",
+      "cxo_name": "2CXO J122817.8+440634",
+      "host": "NGC 4449",
+      "dist_mpc": 4.2,
+      "ra_cxo": 187.0743,
+      "dec_cxo": 44.10938,
+      "dip_obs": "0824450801",
+      "dip_src": 3,
+      "dip_t0": 642527652.3,
+      "dip_w": 4800.0
+    },
+    "chandra": {
+      "master": [],
+      "observations": [],
+      "master_err": "CSC21 err rc=56: b''"
+    },
+    "xmm_epochs": [
+      {
+        "obs_id": "0112521601",
+        "pps_srcnum": 1,
+        "utc_date": null,
+        "pn_ontime_ks": 5.78,
+        "pn_cts": 648.8,
+        "ep_flux": 5.888144247352678e-13,
+        "var_flag": "false",
+        "chi2prob": 0.0188584476709366,
+        "n_strict_dips": 0,
+        "n_relaxed_dips": 0
+      },
+      {
+        "obs_id": "0112521701",
+        "pps_srcnum": null,
+        "utc_date": null,
+        "pn_ontime_ks": 12.31,
+        "pn_cts": 1525.1,
+        "ep_flux": 6.308186937219185e-13,
+        "var_flag": "false",
+        "chi2prob": null
+      },
+      {
+        "obs_id": "0824450801",
+        "pps_srcnum": 3,
+        "utc_date": null,
+        "pn_ontime_ks": 79.06,
+        "pn_cts": 7270.3,
+        "ep_flux": 5.050286360983036e-13,
+        "var_flag": "true",
+        "chi2prob": 1.44136070266698e-12,
+        "n_strict_dips": 1,
+        "n_relaxed_dips": 1,
+        "best_relaxed": {
+          "t_start": 642527652.3,
+          "duration": 4800.0,
+          "grid": 100.0,
+          "depth_pn": 0.5856,
+          "sigma_pn": 10.2,
+          "n_cams": 3,
+          "confirming_mos": {
+            "M1": [
+              0.6527,
+              6.38
+            ],
+            "M2": [
+              0.6531,
+              6.59
+            ]
+          },
+          "best_mos": "M2",
+          "depth_mos": 0.6531,
+          "sigma_mos": 6.59,
+          "r_pre": 0.11166,
+          "r_post": 0.10394,
+          "r_dip": 0.04308,
+          "med_out": 0.12544,
+          "sigma_out_rms": 0.3481,
+          "Z_red": 1.38,
+          "fracexp_min": 0.8,
+          "backv_ratio_max": 2.457,
+          "depth_soft": 0.5187,
+          "depth_hard": 0.763,
+          "HR_base": -0.4525,
+          "HR_dip": -0.687,
+          "delta_HR": -0.2345,
+          "err_delta_HR": 0.0915
+        }
+      },
+      {
+        "obs_id": "0891020201",
+        "pps_srcnum": null,
+        "utc_date": null,
+        "pn_ontime_ks": 31.48,
+        "pn_cts": 3328.2,
+        "ep_flux": 6.054928151748296e-13,
+        "var_flag": "false",
+        "chi2prob": null
+      }
+    ],
+    "occultation_fit": {
+      "mid_eclipse_utc": "2018-05-12 16:30:17",
+      "t_mid_met": 642529817.18,
+      "baseline": 0.8594,
+      "depth_trapezoid": 0.6645,
+      "dur_total_s": 10722.0,
+      "dur_flat_s": 4820.1,
+      "dur_ingress_egress_s": 2951.0,
+      "chi2_const": 843.14,
+      "chi2_trap": 106.53,
+      "dof_trap": 62,
+      "delta_chi2": 736.61,
+      "core_5band": {
+        "0.2-0.5": {
+          "out_cts": 534.3,
+          "core_cts": 16.9,
+          "out_rate": 0.00979,
+          "core_rate": 0.0045,
+          "depth": 0.5405,
+          "err_depth": 0.1134
+        },
+        "0.5-1.0": {
+          "out_cts": 1802.6,
+          "core_cts": 80.4,
+          "out_rate": 0.03302,
+          "core_rate": 0.02136,
+          "depth": 0.353,
+          "err_depth": 0.0737
+        },
+        "1.0-2.0": {
+          "out_cts": 2569.0,
+          "core_cts": 38.5,
+          "out_rate": 0.04705,
+          "core_rate": 0.01021,
+          "depth": 0.783,
+          "err_depth": 0.0353
+        },
+        "2.0-4.5": {
+          "out_cts": 1443.6,
+          "core_cts": 17.5,
+          "out_rate": 0.02644,
+          "core_rate": 0.00464,
+          "depth": 0.8247,
+          "err_depth": 0.0422
+        },
+        "4.5-12.0": {
+          "out_cts": 565.5,
+          "core_cts": 7.2,
+          "out_rate": 0.01036,
+          "core_rate": 0.00192,
+          "depth": 0.815,
+          "err_depth": 0.0693
+        }
+      },
+      "forensic_png": "data/xcube/lead1_xmm_dips/deep_forensics/NGC4449_J122817_deep_forensics.png"
+    }
+  }
+}

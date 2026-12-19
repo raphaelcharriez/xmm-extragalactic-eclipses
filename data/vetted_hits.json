@@ -1,0 +1,6048 @@
+{
+  "n_scanned_obs": 1084,
+  "n_obs_with_hits": 56,
+  "n_unique_sources": 47,
+  "verdict_counts": {
+    "TIER2_VET_INCOMPLETE": 24,
+    "REJECT_GAIA_FOREGROUND_STAR": 17,
+    "REJECT_KNOWN_AGN_VARIABILITY": 6
+  },
+  "candidates": [
+    {
+      "iauname": "5XMM J004703.9-204744",
+      "obs_id": "0844860501",
+      "pps_srcnum": 1,
+      "ra": 11.766423713922336,
+      "dec": -20.79557946286326,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 694532327.34,
+        "duration": 4800.0,
+        "grid": 250.0,
+        "depth_pn": 0.8055,
+        "sigma_pn": 38.55,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8345,
+            22.0
+          ],
+          "M2": [
+            0.7897,
+            21.29
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.8345,
+        "sigma_mos": 22.0,
+        "r_pre": 0.55285,
+        "r_post": 0.48585,
+        "r_dip": 0.09451,
+        "med_out": 0.47695,
+        "sigma_out_rms": 0.2792,
+        "Z_red": 4.53,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 1.44,
+        "depth_soft": 0.8138,
+        "depth_hard": 0.5284,
+        "HR_base": -0.9486,
+        "HR_dip": -0.8747,
+        "delta_HR": 0.0739,
+        "err_delta_HR": 0.0423
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J004703.9m204744_0844860501.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "source_id": 2350537680141497984,
+              "ra": 11.765021685390149,
+              "dec": -20.794153827822765,
+              "phot_g_mean_mag": 20.440205,
+              "bp_rp": null,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 6.97
+            },
+            {
+              "source_id": 2350537680141498240,
+              "ra": 11.764298973612064,
+              "dec": -20.795304722642207,
+              "phot_g_mean_mag": 20.509924,
+              "bp_rp": 1.2705517,
+              "parallax": -0.48490909503147644,
+              "parallax_error": 1.002065,
+              "pmra": -0.53386450748274,
+              "pmra_error": 1.3400501,
+              "pmdec": -3.6752500778808344,
+              "pmdec_error": 1.1739018,
+              "sep_arcsec": 7.22
+            },
+            {
+              "source_id": 2350537680141821056,
+              "ra": 11.7654957493127,
+              "dec": -20.797550249483315,
+              "phot_g_mean_mag": 20.74758,
+              "bp_rp": 0.47213364,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 7.75
+            },
+            {
+              "source_id": 2350537680141498112,
+              "ra": 11.764602284009966,
+              "dec": -20.794047706386664,
+              "phot_g_mean_mag": 19.191742,
+              "bp_rp": 0.47500992,
+              "parallax": 0.20611642838462432,
+              "parallax_error": 0.30721477,
+              "pmra": -0.6135480168918195,
+              "pmra_error": 0.37206796,
+              "pmdec": -0.61802430781575,
+              "pmdec_error": 0.362898,
+              "sep_arcsec": 8.25
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "142.164",
+              "recno": "1820",
+              "PGC": "2758",
+              "HyperLEDA": "NGC0247",
+              "NED": "NGC 0247",
+              "NEDD": "NGC 0247",
+              "IRAS": "NGC 0247",
+              "_2MASS": "NGC247",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "11.785718",
+              "DEJ2000": "-20.76045",
+              "Fastrom": "0",
+              "MajAxis": "9.839",
+              "MinAxis": "2.773"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2CXO J004703.8-204744",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.014",
+              "References": "18"
+            },
+            {
+              "Object Name": "SSTSL2 J004704.02-204742.0",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.039",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J004703.57-204746.2",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.092",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J004703.67-204749.5",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.110",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J004704.46-204743.6",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.122",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J005510.0-374211",
+      "obs_id": "0791010101",
+      "pps_srcnum": 2,
+      "ra": 13.791795333587094,
+      "dec": -37.703252952835676,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 598466367.42,
+        "duration": 9600.0,
+        "grid": 250.0,
+        "depth_pn": 0.5211,
+        "sigma_pn": 13.72,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.3943,
+            5.9
+          ],
+          "M2": [
+            0.4226,
+            6.41
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.4226,
+        "sigma_mos": 6.41,
+        "r_pre": 0.14798,
+        "r_post": 0.18303,
+        "r_dip": 0.07086,
+        "med_out": 0.27991,
+        "sigma_out_rms": 0.3376,
+        "Z_red": 0.86,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 1.588,
+        "depth_soft": 0.5833,
+        "depth_hard": 0.1491,
+        "HR_base": -0.7217,
+        "HR_dip": -0.5037,
+        "delta_HR": 0.218,
+        "err_delta_HR": 0.0573
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J005510.0m374211_0791010101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2CXO J005510.0-374212",
+              "Type": "WR*",
+              "Redshift": "",
+              "Separation": "0.010",
+              "References": "26"
+            },
+            {
+              "Object Name": "WISEA J005510.18-374209.5",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.048",
+              "References": "0"
+            },
+            {
+              "Object Name": "IRAS 00528-3758",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.075",
+              "References": "11"
+            },
+            {
+              "Object Name": "SSTSL2 J005510.44-374205.3",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.135",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J005510.75-374208.9",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.151",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J125048.6+410740",
+      "obs_id": "0404980101",
+      "pps_srcnum": 2,
+      "ra": 192.70263780167855,
+      "dec": 41.12798930839853,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 281048062.39,
+        "duration": 600.0,
+        "grid": 250.0,
+        "depth_pn": 0.6084,
+        "sigma_pn": 6.88,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.7088,
+            4.75
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7088,
+        "sigma_mos": 4.75,
+        "r_pre": 0.32903,
+        "r_post": 0.30459,
+        "r_dip": 0.11929,
+        "med_out": 0.34529,
+        "sigma_out_rms": 0.1603,
+        "Z_red": 3.68,
+        "fracexp_min": 0.816,
+        "backv_ratio_max": 0.935,
+        "depth_soft": 0.5816,
+        "depth_hard": 0.9127,
+        "HR_base": -0.8382,
+        "HR_dip": -0.9639,
+        "delta_HR": -0.1258,
+        "err_delta_HR": 0.0914
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J125048.6p410740_0404980101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "57.555",
+              "recno": "31047",
+              "PGC": "43495",
+              "HyperLEDA": "NGC4736",
+              "NED": "MESSIER 094",
+              "NEDD": "MESSIER 094",
+              "IRAS": "NGC 4736",
+              "_2MASS": "M94",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "192.721248",
+              "DEJ2000": "41.120303",
+              "Fastrom": "0",
+              "MajAxis": "3.872",
+              "MinAxis": "3.342"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2CXO J125048.6+410742",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.027",
+              "References": "16"
+            },
+            {
+              "Object Name": "NGC 4736:[HK83] 54",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.155",
+              "References": "1"
+            },
+            {
+              "Object Name": "NGC 4736:[HK83] 53",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.162",
+              "References": "3"
+            },
+            {
+              "Object Name": "NGC 4736:[LMD2020] K",
+              "Type": "RadioS",
+              "Redshift": "",
+              "Separation": "0.166",
+              "References": "1"
+            },
+            {
+              "Object Name": "2MASS J12504907+4107300",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.197",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J004722.6-252050",
+      "obs_id": "0152020101",
+      "pps_srcnum": 3,
+      "ra": 11.844416617060187,
+      "dec": -25.34728435823811,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 172443652.57,
+        "duration": 9600.0,
+        "grid": 250.0,
+        "depth_pn": 0.5494,
+        "sigma_pn": 18.72,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.5147,
+            11.22
+          ],
+          "M2": [
+            0.5109,
+            10.87
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.5147,
+        "sigma_mos": 11.22,
+        "r_pre": 0.22365,
+        "r_post": 0.19426,
+        "r_dip": 0.08754,
+        "med_out": 0.2619,
+        "sigma_out_rms": 0.2229,
+        "Z_red": 1.66,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.708,
+        "depth_soft": 0.5341,
+        "depth_hard": 0.6062,
+        "HR_base": -0.5629,
+        "HR_dip": -0.6176,
+        "delta_HR": -0.0547,
+        "err_delta_HR": 0.0414
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J004722.6m252050_0152020101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 2344027643592723712,
+              "ra": 11.845938621528141,
+              "dec": -25.347371398781455,
+              "phot_g_mean_mag": 21.297535,
+              "bp_rp": 0.23006248,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 4.96
+            },
+            {
+              "source_id": 2344029121062500864,
+              "ra": 11.847460923882783,
+              "dec": -25.347324921664022,
+              "phot_g_mean_mag": 20.521406,
+              "bp_rp": 0.4461155,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 9.91
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "NGC 0253 X-1",
+              "Type": "XrayS",
+              "Redshift": "0.001391",
+              "Separation": "0.010",
+              "References": "30"
+            },
+            {
+              "Object Name": "2CXO J004722.6-252050",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.013",
+              "References": "3"
+            },
+            {
+              "Object Name": "SSTSL2 J004722.97-252049.7",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.071",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J004722.66-252056.5",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.105",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J004723.14-252046.4",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.126",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J122817.8+440633",
+      "obs_id": "0824450801",
+      "pps_srcnum": 3,
+      "ra": 187.07422284049667,
+      "dec": 44.109361437642434,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 642527652.3,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5856,
+        "sigma_pn": 10.2,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6527,
+            6.38
+          ],
+          "M2": [
+            0.6531,
+            6.59
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6531,
+        "sigma_mos": 6.59,
+        "r_pre": 0.11166,
+        "r_post": 0.10394,
+        "r_dip": 0.04308,
+        "med_out": 0.12544,
+        "sigma_out_rms": 0.3481,
+        "Z_red": 1.38,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.457,
+        "depth_soft": 0.5187,
+        "depth_hard": 0.763,
+        "HR_base": -0.4525,
+        "HR_dip": -0.687,
+        "delta_HR": -0.2345,
+        "err_delta_HR": 0.0915
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J122817.8p440633_0824450801.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "91.833",
+              "recno": "29415",
+              "PGC": "40973",
+              "HyperLEDA": "NGC4449",
+              "NED": "NGC 4449",
+              "NEDD": "NGC 4449",
+              "IRAS": "",
+              "_2MASS": "NGC4449",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "187.046261",
+              "DEJ2000": "44.093628",
+              "Fastrom": "0",
+              "MajAxis": "2.328",
+              "MinAxis": "1.355"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "SSTSL2 J122817.78+440634.5",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.005",
+              "References": "20"
+            },
+            {
+              "Object Name": "WISEA J122817.83+440632.1",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.025",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J12281766+4406336",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.026",
+              "References": "0"
+            },
+            {
+              "Object Name": "NGC 4449:[RJG2008] 38",
+              "Type": "RadioS",
+              "Redshift": "",
+              "Separation": "0.065",
+              "References": "1"
+            },
+            {
+              "Object Name": "NGC 4449:[CM69] 46",
+              "Type": "HII",
+              "Redshift": "0.000751",
+              "Separation": "0.083",
+              "References": "3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J073655.6+653540",
+      "obs_id": "0870870801",
+      "pps_srcnum": 3,
+      "ra": 114.23190632006241,
+      "dec": 65.59464378779602,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 735529403.37,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5248,
+        "sigma_pn": 8.1,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.5191,
+            5.05
+          ],
+          "M2": [
+            0.5617,
+            5.54
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.5617,
+        "sigma_mos": 5.54,
+        "r_pre": 0.11326,
+        "r_post": 0.10348,
+        "r_dip": 0.04917,
+        "med_out": 0.11161,
+        "sigma_out_rms": 0.3648,
+        "Z_red": 1.57,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.164,
+        "depth_soft": 0.5374,
+        "depth_hard": 0.4956,
+        "HR_base": -0.3966,
+        "HR_dip": -0.3595,
+        "delta_HR": 0.0371,
+        "err_delta_HR": 0.0908
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J073655.6p653540_0870870801.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "source_id": 1089775594046261248,
+              "ra": 114.23278064641877,
+              "dec": 65.59490772385494,
+              "phot_g_mean_mag": 19.304947,
+              "bp_rp": 0.8336506,
+              "parallax": 0.21608430094149686,
+              "parallax_error": 0.2947177,
+              "pmra": -0.178124921186376,
+              "pmra_error": 0.14842093,
+              "pmdec": -0.4890593004154236,
+              "pmdec_error": 0.26115978,
+              "sep_arcsec": 1.61
+            },
+            {
+              "source_id": 1089775594047912064,
+              "ra": 114.23185204147913,
+              "dec": 65.59324056671443,
+              "phot_g_mean_mag": 20.64948,
+              "bp_rp": 1.4380417,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 5.05
+            },
+            {
+              "source_id": 1089775662766526848,
+              "ra": 114.22868192014192,
+              "dec": 65.59402908139661,
+              "phot_g_mean_mag": 20.533482,
+              "bp_rp": 0.8798523,
+              "parallax": 0.01649957813807748,
+              "parallax_error": 0.9266273,
+              "pmra": 0.021305842819937748,
+              "pmra_error": 0.46639973,
+              "pmdec": 0.5322148958399945,
+              "pmdec_error": 0.79976773,
+              "sep_arcsec": 5.28
+            },
+            {
+              "source_id": 1089775662767389056,
+              "ra": 114.22960866144253,
+              "dec": 65.59321936469131,
+              "phot_g_mean_mag": 20.518137,
+              "bp_rp": null,
+              "parallax": 1.0977264787902385,
+              "parallax_error": 1.3002303,
+              "pmra": -0.7769213728482993,
+              "pmra_error": 1.974023,
+              "pmdec": -1.4123145840588474,
+              "pmdec_error": 1.6133027,
+              "sep_arcsec": 6.16
+            },
+            {
+              "source_id": 1089775662765748480,
+              "ra": 114.22699305620577,
+              "dec": 65.59570162426655,
+              "phot_g_mean_mag": 20.081108,
+              "bp_rp": 0.5822544,
+              "parallax": -1.3386789108008443,
+              "parallax_error": 0.85776496,
+              "pmra": -2.390713111480964,
+              "pmra_error": 0.43282834,
+              "pmdec": -1.1903226170731944,
+              "pmdec_error": 0.78929967,
+              "sep_arcsec": 8.24
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "38.395",
+              "recno": "14842",
+              "PGC": "21396",
+              "HyperLEDA": "NGC2403",
+              "NED": "NGC 2403",
+              "NEDD": "NGC 2403",
+              "IRAS": "NGC 2403",
+              "_2MASS": "NGC2403",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "114.214237",
+              "DEJ2000": "65.60242",
+              "Fastrom": "0",
+              "MajAxis": "9.976",
+              "MinAxis": "5.035"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2CXO J073655.5+653540",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.006",
+              "References": "9"
+            },
+            {
+              "Object Name": "SSTSL2 J073655.92+653540.1",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.029",
+              "References": "0"
+            },
+            {
+              "Object Name": "NGC 2403:[LBZ2013] 0006",
+              "Type": "SNR",
+              "Redshift": "",
+              "Separation": "0.036",
+              "References": "2"
+            },
+            {
+              "Object Name": "NGC 2403:[HK83] 233",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.038",
+              "References": "1"
+            },
+            {
+              "Object Name": "SSTSL2 J073655.78+653539.5",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.038",
+              "References": "2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J132107.0+330930",
+      "obs_id": "0105860101",
+      "pps_srcnum": 3,
+      "ra": 200.2791750091465,
+      "dec": 33.158535078970246,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 158145951.07,
+        "duration": 4800.0,
+        "grid": 250.0,
+        "depth_pn": 0.5449,
+        "sigma_pn": 5.54,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M1": [
+            0.5202,
+            3.12
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.5202,
+        "sigma_mos": 3.12,
+        "r_pre": 0.04509,
+        "r_post": 0.03454,
+        "r_dip": 0.01572,
+        "med_out": 0.02966,
+        "sigma_out_rms": 0.8582,
+        "Z_red": 1.05,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 2.151,
+        "depth_soft": 0.5386,
+        "depth_hard": 0.9709,
+        "HR_base": -0.9707,
+        "HR_dip": -0.9981,
+        "delta_HR": -0.0275,
+        "err_delta_HR": 0.1209
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=15.14 sep=1.0\" plx/e=184.7 pm=47.3(1045.5\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 1469707542058228992,
+              "ra": 200.27908325070646,
+              "dec": 33.158265767854004,
+              "phot_g_mean_mag": 15.136106,
+              "bp_rp": 2.645362,
+              "parallax": 7.4210152034958865,
+              "parallax_error": 0.040188454,
+              "pmra": -42.568160324978024,
+              "pmra_error": 0.03281705,
+              "pmdec": -20.701501153803143,
+              "pmdec_error": 0.031191083,
+              "sep_arcsec": 1.01
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "177.757",
+              "recno": "125907",
+              "PGC": "2024495",
+              "HyperLEDA": "PGC2024495",
+              "NED": "",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "13205403+3308213",
+              "SDSSph": "1237665023836881213",
+              "SDSSsp": "--",
+              "RAJ2000": "200.224851",
+              "DEJ2000": "33.139315",
+              "Fastrom": "0",
+              "MajAxis": "0.199",
+              "MinAxis": "0.112"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J132106.99+330929.8",
+              "Type": "*",
+              "Redshift": "0.788300",
+              "Separation": "0.014",
+              "References": "5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J121059.5+502832",
+      "obs_id": "0203170101",
+      "pps_srcnum": 3,
+      "ra": 182.74823708370172,
+      "dec": 50.475599434804,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 201085623.64,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5515,
+        "sigma_pn": 5.38,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.6296,
+            3.65
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6296,
+        "sigma_mos": 3.65,
+        "r_pre": 0.03019,
+        "r_post": 0.02882,
+        "r_dip": 0.01293,
+        "med_out": 0.02795,
+        "sigma_out_rms": 0.7364,
+        "Z_red": 0.74,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.84,
+        "depth_soft": 0.4155,
+        "depth_hard": 0.6737,
+        "HR_base": 0.0531,
+        "HR_dip": -0.234,
+        "delta_HR": -0.287,
+        "err_delta_HR": 0.1703
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J121059.5p502832_0203170101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "56.486",
+              "recno": "27949",
+              "PGC": "38795",
+              "HyperLEDA": "NGC4157",
+              "NED": "NGC 4157",
+              "NEDD": "NGC 4157",
+              "IRAS": "NGC 4157",
+              "_2MASS": "NGC4157",
+              "SDSSph": "1237658613595439154",
+              "SDSSsp": "--",
+              "RAJ2000": "182.768023",
+              "DEJ2000": "50.484962",
+              "Fastrom": "0",
+              "MajAxis": "3.288",
+              "MinAxis": "0.59"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2MASS J12105940+5028345",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.049",
+              "References": "3"
+            },
+            {
+              "Object Name": "2MASS J12105876+5028303",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.133",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J121058.88+502838.5",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.154",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J12105913+5028411",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.166",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J12105863+5028370",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.170",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J121856.3+472125",
+      "obs_id": "0400560301",
+      "pps_srcnum": 17,
+      "ra": 184.73496931885427,
+      "dec": 47.35703268648639,
+      "queue": "1A_EXTRAGAL_XRB",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 280207295.33,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.7965,
+        "sigma_pn": 5.66,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            1.2008,
+            3.79
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 1.2008,
+        "sigma_mos": 3.79,
+        "r_pre": 0.01785,
+        "r_post": 0.01953,
+        "r_dip": 0.00363,
+        "med_out": 0.01083,
+        "sigma_out_rms": 1.5411,
+        "Z_red": 0.84,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.91,
+        "depth_soft": 0.8076,
+        "depth_hard": 0.7483,
+        "HR_base": -0.6282,
+        "HR_dip": -0.54,
+        "delta_HR": 0.0882,
+        "err_delta_HR": 0.4565
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J121856.3p472125_0400560301.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "SSTSL2 J121856.05+472128.6",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.080",
+              "References": "4"
+            },
+            {
+              "Object Name": "SSTSL2 J121856.36+472131.1",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.098",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J121857.00+472125.6",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.104",
+              "References": "0"
+            },
+            {
+              "Object Name": "RX J121856.5+472124",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.118",
+              "References": "6"
+            },
+            {
+              "Object Name": "WISEA J121855.57+472132.9",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.188",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J132519.3-382453",
+      "obs_id": "0780561701",
+      "pps_srcnum": 1,
+      "ra": 201.33059831486668,
+      "dec": -38.414734800300174,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 585846980.57,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.7079,
+        "sigma_pn": 99.74,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.7042,
+            45.59
+          ],
+          "M2": [
+            0.7164,
+            47.15
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7164,
+        "sigma_mos": 47.15,
+        "r_pre": 1.99445,
+        "r_post": 2.11356,
+        "r_dip": 0.58251,
+        "med_out": 2.21837,
+        "sigma_out_rms": 0.3655,
+        "Z_red": 1.94,
+        "fracexp_min": 0.828,
+        "backv_ratio_max": 1.985,
+        "depth_soft": 0.7068,
+        "depth_hard": 0.753,
+        "HR_base": -0.9452,
+        "HR_dip": -0.9536,
+        "delta_HR": -0.0084,
+        "err_delta_HR": 0.0063
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 6162481890199388928,
+              "ra": 201.33075190220214,
+              "dec": -38.414614499047055,
+              "phot_g_mean_mag": 16.70066,
+              "bp_rp": 0.9035988,
+              "parallax": 0.05333246495009639,
+              "parallax_error": 0.071396746,
+              "pmra": -0.07090868793582993,
+              "pmra_error": 0.06576625,
+              "pmdec": -0.03226445208239395,
+              "pmdec_error": 0.058434326,
+              "sep_arcsec": 0.61
+            },
+            {
+              "source_id": 6162481782826060288,
+              "ra": 201.32815480590344,
+              "dec": -38.414519450365574,
+              "phot_g_mean_mag": 17.513693,
+              "bp_rp": 0.76706123,
+              "parallax": -0.17977867217004295,
+              "parallax_error": 0.09731041,
+              "pmra": -3.377469265838077,
+              "pmra_error": 0.08744451,
+              "pmdec": -5.284844914854606,
+              "pmdec_error": 0.07404437,
+              "sep_arcsec": 6.94
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.615",
+              "recno": "634097",
+              "RAJ2000": "201.3307523",
+              "DEJ2000": "-38.4146145",
+              "Name": "IRAS 13224-3809",
+              "Type": "ARX",
+              "Rmag": "12.76",
+              "Bmag": "12.37",
+              "Comment": "jG",
+              "R": "1",
+              "B": "-",
+              "z": "0.065",
+              "rName": "0192",
+              "rz": "0950",
+              "XName": "2CXO J132519.3-382452"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "WISEA J132519.39-382452.6",
+              "Type": "G",
+              "Redshift": "0.065799",
+              "Separation": "0.012",
+              "References": "205"
+            },
+            {
+              "Object Name": "GALEXASC J132519.30-382452.4",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.013",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J13251882-3824522",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.103",
+              "References": "0"
+            },
+            {
+              "Object Name": "1WGA J1325.3-3824",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.135",
+              "References": "0"
+            },
+            {
+              "Object Name": "NVSS J132519-382442",
+              "Type": "RadioS",
+              "Redshift": "",
+              "Separation": "0.181",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J122548.8+333248",
+      "obs_id": "0142830101",
+      "pps_srcnum": 1,
+      "ra": 186.45371540371266,
+      "dec": 33.546667724366586,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 186572562.7,
+        "duration": 9600.0,
+        "grid": 250.0,
+        "depth_pn": 0.6359,
+        "sigma_pn": 76.69,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6243,
+            44.06
+          ],
+          "M2": [
+            0.5948,
+            41.04
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.6243,
+        "sigma_mos": 44.06,
+        "r_pre": 1.91368,
+        "r_post": 1.69447,
+        "r_dip": 0.61696,
+        "med_out": 0.84469,
+        "sigma_out_rms": 0.8553,
+        "Z_red": 2.08,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.799,
+        "depth_soft": 0.7589,
+        "depth_hard": 0.4611,
+        "HR_base": -0.1737,
+        "HR_dip": 0.2229,
+        "delta_HR": 0.3966,
+        "err_delta_HR": 0.0158
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 4016037658643693696,
+              "ra": 186.45358290816654,
+              "dec": 33.546864255853805,
+              "phot_g_mean_mag": 16.760485,
+              "bp_rp": 0.69418335,
+              "parallax": -0.5451574051073479,
+              "parallax_error": 0.13446318,
+              "pmra": -2.6667508480252233,
+              "pmra_error": 0.16561964,
+              "pmdec": 0.6970565212967195,
+              "pmdec_error": 0.13345386,
+              "sep_arcsec": 0.81
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.772",
+              "recno": "554387",
+              "RAJ2000": "186.4535997",
+              "DEJ2000": "33.5468597",
+              "Name": "NGC 4395",
+              "Type": "NRX",
+              "Rmag": "15.2",
+              "Bmag": "17.55",
+              "Comment": "pmG",
+              "R": "-",
+              "B": "-",
+              "z": "0.001",
+              "rName": "PGC",
+              "rz": "DR16",
+              "XName": "CXOG J122548.8+333248"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.439",
+              "recno": "29177",
+              "PGC": "40596",
+              "HyperLEDA": "NGC4395",
+              "NED": "NGC 4395",
+              "NEDD": "NGC 4395",
+              "IRAS": "F12234+3348",
+              "_2MASS": "NGC4395",
+              "SDSSph": "1237665228379717646",
+              "SDSSsp": "--",
+              "RAJ2000": "186.453741",
+              "DEJ2000": "33.546788",
+              "Fastrom": "0",
+              "MajAxis": "2.084",
+              "MinAxis": "0.695"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "PGC 040596:[PSS91] b",
+              "Type": "PofG",
+              "Redshift": "",
+              "Separation": "0.002",
+              "References": "2"
+            },
+            {
+              "Object Name": "NGC 4395",
+              "Type": "G",
+              "Redshift": "0.001064",
+              "Separation": "0.013",
+              "References": "934"
+            },
+            {
+              "Object Name": "NGC 4395:[RBD96] 02",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.087",
+              "References": "1"
+            },
+            {
+              "Object Name": "NGC 4395:[SL2011] 2_027",
+              "Type": "*Cl",
+              "Redshift": "",
+              "Separation": "0.100",
+              "References": "1"
+            },
+            {
+              "Object Name": "NGC 4395:[SL2011] 2_054",
+              "Type": "*Cl",
+              "Redshift": "",
+              "Separation": "0.109",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J080727.6-763159",
+      "obs_id": "0205770101",
+      "pps_srcnum": 1,
+      "ra": 121.86520610485314,
+      "dec": -76.53305525770253,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 188315486.21,
+        "duration": 300.0,
+        "grid": 100.0,
+        "depth_pn": 0.9573,
+        "sigma_pn": 24.3,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9742,
+            15.01
+          ],
+          "M2": [
+            0.9409,
+            15.05
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.9409,
+        "sigma_mos": 15.05,
+        "r_pre": 1.39629,
+        "r_post": 1.77652,
+        "r_dip": 0.05964,
+        "med_out": 1.139,
+        "sigma_out_rms": 0.3804,
+        "Z_red": 3.17,
+        "fracexp_min": 0.834,
+        "backv_ratio_max": 1.497,
+        "depth_soft": 0.9368,
+        "depth_hard": 1.001,
+        "HR_base": -0.3616,
+        "HR_dip": -1.0148,
+        "delta_HR": -0.6532,
+        "err_delta_HR": 0.2377
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J080727.6m763159_0205770101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "WISEA J080727.68-763159.9",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.017",
+              "References": "0"
+            },
+            {
+              "Object Name": "Z Cha",
+              "Type": "!V*",
+              "Redshift": "0.000000",
+              "Separation": "0.029",
+              "References": "6"
+            },
+            {
+              "Object Name": "2MASS J08072954-7631596",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.111",
+              "References": "0"
+            },
+            {
+              "Object Name": "1WGA J0807.4-7632",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.167",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J025608.1+192634",
+      "obs_id": "0652480201",
+      "pps_srcnum": 1,
+      "ra": 44.03410663737621,
+      "dec": 19.442812997283315,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 396947993.76,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.9206,
+        "sigma_pn": 52.69,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9276,
+            33.95
+          ],
+          "M2": [
+            0.9021,
+            32.78
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.9276,
+        "sigma_mos": 33.95,
+        "r_pre": 1.10761,
+        "r_post": 1.16451,
+        "r_dip": 0.08794,
+        "med_out": 1.0801,
+        "sigma_out_rms": 0.369,
+        "Z_red": 2.93,
+        "fracexp_min": 0.802,
+        "backv_ratio_max": 1.066,
+        "depth_soft": 0.9059,
+        "depth_hard": 0.9216,
+        "HR_base": 0.8792,
+        "HR_dip": 0.8567,
+        "delta_HR": -0.0224,
+        "err_delta_HR": 0.0564
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J025608.1p192634_0652480201.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "XY Ari",
+              "Type": "V*",
+              "Redshift": "",
+              "Separation": "0.001",
+              "References": "20"
+            },
+            {
+              "Object Name": "CXO J025607.5+192626",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.192",
+              "References": "1"
+            },
+            {
+              "Object Name": "CXO J025607.8+192646",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.232",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J221832.7+192520",
+      "obs_id": "0721790101",
+      "pps_srcnum": 1,
+      "ra": 334.63635484826375,
+      "dec": 19.42234155958794,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 501810166.64,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.8584,
+        "sigma_pn": 64.62,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8645,
+            38.47
+          ],
+          "M2": [
+            0.8646,
+            38.19
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.8645,
+        "sigma_mos": 38.47,
+        "r_pre": 1.92808,
+        "r_post": 2.153,
+        "r_dip": 0.27296,
+        "med_out": 1.45536,
+        "sigma_out_rms": 0.6325,
+        "Z_red": 1.19,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.322,
+        "depth_soft": 0.8053,
+        "depth_hard": 0.9428,
+        "HR_base": -0.2218,
+        "HR_dip": -0.6849,
+        "delta_HR": -0.4631,
+        "err_delta_HR": 0.0366
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=17.31 sep=0.5\" plx/e=39.8 pm=20.9(144.6\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 1777232423131443840,
+              "ra": 334.63647080007615,
+              "dec": 19.42226668590977,
+              "phot_g_mean_mag": 17.312456,
+              "bp_rp": 0.8238354,
+              "parallax": 4.127403467355321,
+              "parallax_error": 0.10381611,
+              "pmra": -5.30717395431121,
+              "pmra_error": 0.09909885,
+              "pmdec": -20.189995323267816,
+              "pmdec_error": 0.10503514,
+              "sep_arcsec": 0.48
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "GALEXASC J221832.75+192520.5",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.008",
+              "References": "11"
+            },
+            {
+              "Object Name": "WISEA J221832.75+192520.2",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.008",
+              "References": "1"
+            },
+            {
+              "Object Name": "WISEA J221833.69+192515.1",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.244",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J130753.7+535130",
+      "obs_id": "0056021001",
+      "pps_srcnum": 1,
+      "ra": 196.97408819765351,
+      "dec": 53.85855950120952,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 156590749.56,
+        "duration": 1200.0,
+        "grid": 250.0,
+        "depth_pn": 0.7518,
+        "sigma_pn": 35.23,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.7406,
+            18.05
+          ],
+          "M2": [
+            0.8051,
+            20.77
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.8051,
+        "sigma_mos": 20.77,
+        "r_pre": 1.7668,
+        "r_post": 1.93919,
+        "r_dip": 0.43854,
+        "med_out": 1.65041,
+        "sigma_out_rms": 0.4369,
+        "Z_red": 1.56,
+        "fracexp_min": 0.803,
+        "backv_ratio_max": 1.217,
+        "depth_soft": 0.7288,
+        "depth_hard": 0.8768,
+        "HR_base": -0.6815,
+        "HR_dip": -0.8415,
+        "delta_HR": -0.16,
+        "err_delta_HR": 0.0333
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=19.85 sep=0.6\" plx/e=14.0 pm=12.3(40.8\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 1563999425873420800,
+              "ra": 196.97432179935626,
+              "dec": 53.85845196053658,
+              "phot_g_mean_mag": 19.848454,
+              "bp_rp": 0.8687,
+              "parallax": 1.5233561279957017,
+              "parallax_error": 0.108761095,
+              "pmra": -11.457550440182775,
+              "pmra_error": 0.19946459,
+              "pmdec": -4.57103940519541,
+              "pmdec_error": 0.22762206,
+              "sep_arcsec": 0.63
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "_r": "141.907",
+              "recno": "141484",
+              "PGC": "2816037",
+              "HyperLEDA": "PGC2816037",
+              "NED": "SBS 1305+541A",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "13073964+5350241",
+              "SDSSph": "1237658916922392740",
+              "SDSSsp": "1169838635927758848",
+              "RAJ2000": "196.914987",
+              "DEJ2000": "53.840167",
+              "Fastrom": "0",
+              "MajAxis": "0.355",
+              "MinAxis": "0.14"
+            },
+            {
+              "_r": "167.052",
+              "recno": "174921",
+              "PGC": "4011862",
+              "HyperLEDA": "SDSSJ130746.32+535404.2",
+              "NED": "SDSS J130746.30+535404.2",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "",
+              "SDSSph": "1237658916922392751",
+              "SDSSsp": "--",
+              "RAJ2000": "196.94303",
+              "DEJ2000": "53.901199",
+              "Fastrom": "0",
+              "MajAxis": "0.206",
+              "MinAxis": "0.104"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "GALEXASC J130753.79+535130.6",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.004",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J13075386+5351304",
+              "Type": "*",
+              "Redshift": "-0.000143",
+              "Separation": "0.013",
+              "References": "2"
+            },
+            {
+              "Object Name": "EV UMa",
+              "Type": "V*",
+              "Redshift": "-0.000020",
+              "Separation": "0.027",
+              "References": "13"
+            },
+            {
+              "Object Name": "WISEA J130754.19+535127.1",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.105",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J105627.4+070036",
+      "obs_id": "0200530501",
+      "pps_srcnum": 1,
+      "ra": 164.11425437633773,
+      "dec": 7.010113325021566,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 264471993.96,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.623,
+        "sigma_pn": 33.99,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.7259,
+            25.05
+          ],
+          "M2": [
+            0.733,
+            26.05
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.733,
+        "sigma_mos": 26.05,
+        "r_pre": 1.52032,
+        "r_post": 1.82087,
+        "r_dip": 0.57316,
+        "med_out": 1.04117,
+        "sigma_out_rms": 1.8074,
+        "Z_red": 1.79,
+        "fracexp_min": 0.827,
+        "backv_ratio_max": 1.667,
+        "depth_soft": 0.6131,
+        "depth_hard": 0.9696,
+        "HR_base": -0.9409,
+        "HR_dip": -0.9952,
+        "delta_HR": -0.0543,
+        "err_delta_HR": 0.0105
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J105627.4p070036_0200530501.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "GALEXASC J105627.23+070035.8",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.047",
+              "References": "1"
+            },
+            {
+              "Object Name": "GALEXMSC J105626.60+070028.6",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.241",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J011908.6-341131",
+      "obs_id": "0831790701",
+      "pps_srcnum": 1,
+      "ra": 19.78611649772912,
+      "dec": -34.19194918700766,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 664053800.25,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.5112,
+        "sigma_pn": 23.84,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6347,
+            13.63
+          ],
+          "M2": [
+            0.6175,
+            14.43
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6175,
+        "sigma_mos": 14.43,
+        "r_pre": 0.44643,
+        "r_post": 0.57434,
+        "r_dip": 0.21822,
+        "med_out": 0.33088,
+        "sigma_out_rms": 1.3938,
+        "Z_red": 2.25,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 1.787,
+        "depth_soft": 0.5122,
+        "depth_hard": 1.2959,
+        "HR_base": -0.9953,
+        "HR_dip": -1.0029,
+        "delta_HR": -0.0076,
+        "err_delta_HR": 0.0149
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=19.96 sep=4.6\" plx/e=3.9 pm=4.2(6.6\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 5014430191310916224,
+              "ra": 19.78609674470866,
+              "dec": -34.19181357908224,
+              "phot_g_mean_mag": 17.567017,
+              "bp_rp": 0.8738909,
+              "parallax": 0.19351068234879215,
+              "parallax_error": 0.1447628,
+              "pmra": -0.26255549329620526,
+              "pmra_error": 0.12659721,
+              "pmdec": -0.05861897124089853,
+              "pmdec_error": 0.11496064,
+              "sep_arcsec": 0.49
+            },
+            {
+              "source_id": 5014430191309614336,
+              "ra": 19.787648086055157,
+              "dec": -34.19203185360233,
+              "phot_g_mean_mag": 19.959986,
+              "bp_rp": 1.585619,
+              "parallax": 1.9732895390030023,
+              "parallax_error": 0.50186205,
+              "pmra": -4.218893144652788,
+              "pmra_error": 0.5023118,
+              "pmdec": -0.08582412993423941,
+              "pmdec_error": 0.39871192,
+              "sep_arcsec": 4.57
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.707",
+              "recno": "88156",
+              "RAJ2000": "19.7859167",
+              "DEJ2000": "-34.1920556",
+              "Name": "TGS564Z081",
+              "Type": "NX",
+              "Rmag": "11.69",
+              "Bmag": "11.95",
+              "Comment": "ja",
+              "R": "1",
+              "B": "1",
+              "z": "0.018",
+              "rName": "2dF",
+              "rz": "6dAGN",
+              "XName": "4XMM J011908.6-341130"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.672",
+              "recno": "149873",
+              "PGC": "3175144",
+              "HyperLEDA": "PGC3175144",
+              "NED": "2MASX J01190869-3411305",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "01190869-3411305",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "19.786088",
+              "DEJ2000": "-34.191764",
+              "Fastrom": "0",
+              "MajAxis": "0.221",
+              "MinAxis": "0.181"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "WISEA J011908.68-341130.5",
+              "Type": "G",
+              "Redshift": "0.018186",
+              "Separation": "0.008",
+              "References": "5"
+            },
+            {
+              "Object Name": "GALEXASC J011908.61-341130.1",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.019",
+              "References": "0"
+            },
+            {
+              "Object Name": "GSN 069",
+              "Type": "G",
+              "Redshift": "0.018100",
+              "Separation": "0.049",
+              "References": "66"
+            },
+            {
+              "Object Name": "2MASS J01190903-3411313",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.076",
+              "References": "0"
+            },
+            {
+              "Object Name": "APMUKS(BJ) B011650.86-342716.6",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.149",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J133000.9+471343",
+      "obs_id": "0883550301",
+      "pps_srcnum": 2,
+      "ra": 202.50410478643937,
+      "dec": 47.228824253648504,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 757949453.51,
+        "duration": 600.0,
+        "grid": 250.0,
+        "depth_pn": 0.5468,
+        "sigma_pn": 5.06,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.7236,
+            4.54
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7236,
+        "sigma_mos": 4.54,
+        "r_pre": 0.22773,
+        "r_post": 0.22757,
+        "r_dip": 0.10314,
+        "med_out": 0.1817,
+        "sigma_out_rms": 0.3832,
+        "Z_red": 1.92,
+        "fracexp_min": 0.808,
+        "backv_ratio_max": 0.571,
+        "depth_soft": 0.5052,
+        "depth_hard": 0.6892,
+        "HR_base": -0.5483,
+        "HR_dip": -0.6903,
+        "delta_HR": -0.142,
+        "err_delta_HR": 0.1511
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J133000.9p471343_0883550301.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "source_id": 1551990422436538112,
+              "ra": 202.50463745972854,
+              "dec": 47.22914100135316,
+              "phot_g_mean_mag": 19.775496,
+              "bp_rp": 0.30702972,
+              "parallax": -1.2775890828687113,
+              "parallax_error": 0.8813056,
+              "pmra": -2.747593544517516,
+              "pmra_error": 0.7255988,
+              "pmdec": -0.6464981781462955,
+              "pmdec_error": 0.8764862,
+              "sep_arcsec": 1.73
+            },
+            {
+              "source_id": 1551990422434680576,
+              "ra": 202.5069431404805,
+              "dec": 47.229282492040795,
+              "phot_g_mean_mag": 21.066559,
+              "bp_rp": 0.46451187,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 7.13
+            },
+            {
+              "source_id": 1551990422434680704,
+              "ra": 202.50705206671196,
+              "dec": 47.23004845177932,
+              "phot_g_mean_mag": 19.048094,
+              "bp_rp": 0.36071014,
+              "parallax": -0.0549990559318248,
+              "parallax_error": 0.53784853,
+              "pmra": 0.7044798858917964,
+              "pmra_error": 0.4031634,
+              "pmdec": 0.2395901795974115,
+              "pmdec_error": 0.48605284,
+              "sep_arcsec": 8.45
+            },
+            {
+              "source_id": 1551990422435942144,
+              "ra": 202.50403132707115,
+              "dec": 47.226324349356396,
+              "phot_g_mean_mag": 21.230526,
+              "bp_rp": -0.79118156,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 9.0
+            },
+            {
+              "source_id": 1551990422435596416,
+              "ra": 202.50665371456,
+              "dec": 47.230934949117284,
+              "phot_g_mean_mag": 20.978823,
+              "bp_rp": 0.64676857,
+              "parallax": 4.608106445305908,
+              "parallax_error": 2.7681744,
+              "pmra": 4.252565443324156,
+              "pmra_error": 1.8203244,
+              "pmdec": 7.2019609868183645,
+              "pmdec_error": 2.7304814,
+              "sep_arcsec": 9.83
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "_r": "147.773",
+              "recno": "33954",
+              "PGC": "47404",
+              "HyperLEDA": "NGC5194",
+              "NED": "MESSIER 051a",
+              "NEDD": "MESSIER 051a",
+              "IRAS": "NGC 5194",
+              "_2MASS": "M51A",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "202.469547",
+              "DEJ2000": "47.195151",
+              "Fastrom": "0",
+              "MajAxis": "6.854",
+              "MinAxis": "5.834"
+            },
+            {
+              "_r": "135.075",
+              "recno": "33960",
+              "PGC": "47413",
+              "HyperLEDA": "NGC5195",
+              "NED": "MESSIER 051b",
+              "NEDD": "MESSIER 051b",
+              "IRAS": "NGC 5195",
+              "_2MASS": "M51B",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "202.497309",
+              "DEJ2000": "47.26606",
+              "Fastrom": "0",
+              "MajAxis": "2.748",
+              "MinAxis": "2.178"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "MESSIER 051:[ERH2016] 04",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.003",
+              "References": "1"
+            },
+            {
+              "Object Name": "2CXO J133001.0+471343",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.006",
+              "References": "7"
+            },
+            {
+              "Object Name": "MESSIER 051:[ERH2016] 08",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.006",
+              "References": "1"
+            },
+            {
+              "Object Name": "MESSIER 051:[ERH2016] 02",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.008",
+              "References": "1"
+            },
+            {
+              "Object Name": "MESSIER 051:[ERH2016] 01",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.011",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J023147.1-102011",
+      "obs_id": "0861910201",
+      "pps_srcnum": 1,
+      "ra": 37.946614643169866,
+      "dec": -10.336465325342857,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 712319875.33,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.643,
+        "sigma_pn": 39.42,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6798,
+            19.06
+          ],
+          "M2": [
+            0.6529,
+            17.71
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.6798,
+        "sigma_mos": 19.06,
+        "r_pre": 0.49366,
+        "r_post": 0.81963,
+        "r_dip": 0.17625,
+        "med_out": 0.34682,
+        "sigma_out_rms": 2.2311,
+        "Z_red": 0.76,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.901,
+        "depth_soft": 0.6444,
+        "depth_hard": 0.1621,
+        "HR_base": -0.9948,
+        "HR_dip": -0.9877,
+        "delta_HR": 0.0071,
+        "err_delta_HR": 0.0155
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J023147.1m102011_0861910201.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 5175230498401972992,
+              "ra": 37.94650271494599,
+              "dec": -10.336379659364388,
+              "phot_g_mean_mag": 20.857206,
+              "bp_rp": 1.2894077,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 0.5
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J023147.16-102011.0",
+              "Type": "G",
+              "Redshift": "0.050500",
+              "Separation": "0.008",
+              "References": "18"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J155930.2+255513",
+      "obs_id": "0882640301",
+      "pps_srcnum": 1,
+      "ra": 239.87588821889582,
+      "dec": 25.920362480609516,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 746122412.32,
+        "duration": 9600.0,
+        "grid": 250.0,
+        "depth_pn": 0.5045,
+        "sigma_pn": 21.57,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.448,
+            10.53
+          ],
+          "M2": [
+            0.3979,
+            9.2
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.448,
+        "sigma_mos": 10.53,
+        "r_pre": 0.29761,
+        "r_post": 0.2823,
+        "r_dip": 0.13987,
+        "med_out": 0.31547,
+        "sigma_out_rms": 0.3796,
+        "Z_red": 1.15,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.749,
+        "depth_soft": -0.4852,
+        "depth_hard": 0.5182,
+        "HR_base": 0.973,
+        "HR_dip": 0.919,
+        "delta_HR": -0.054,
+        "err_delta_HR": 0.0223
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=8.72 sep=0.9\" plx/e=39.8 pm=12.8(401.5\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 1220110705972528512,
+              "ra": 239.87565390231384,
+              "dec": 25.92022378794317,
+              "phot_g_mean_mag": 8.724516,
+              "bp_rp": 2.2908888,
+              "parallax": 1.091953080183618,
+              "parallax_error": 0.027456844,
+              "pmra": -4.460514025472229,
+              "pmra_error": 0.01581345,
+              "pmdec": 12.015858297686835,
+              "pmdec_error": 0.027732959,
+              "sep_arcsec": 0.91
+            },
+            {
+              "source_id": 1220110705972660608,
+              "ra": 239.87594666095464,
+              "dec": 25.918325055316657,
+              "phot_g_mean_mag": 21.635035,
+              "bp_rp": null,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 7.34
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "T CrB",
+              "Type": "!V*",
+              "Redshift": "",
+              "Separation": "0.019",
+              "References": "8"
+            },
+            {
+              "Object Name": "SDSS J155929.51+255513.2",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.157",
+              "References": "1"
+            },
+            {
+              "Object Name": "SDSS J155930.93+255503.4",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.232",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J050349.2-282308",
+      "obs_id": "0801780301",
+      "pps_srcnum": 1,
+      "ra": 75.95514690558763,
+      "dec": -28.385542230782868,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 636813683.6,
+        "duration": 1200.0,
+        "grid": 250.0,
+        "depth_pn": 0.8331,
+        "sigma_pn": 31.38,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8484,
+            18.31
+          ],
+          "M2": [
+            0.7838,
+            15.19
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.8484,
+        "sigma_mos": 18.31,
+        "r_pre": 1.10616,
+        "r_post": 1.07184,
+        "r_dip": 0.17885,
+        "med_out": 1.02145,
+        "sigma_out_rms": 0.5369,
+        "Z_red": 1.68,
+        "fracexp_min": 0.805,
+        "backv_ratio_max": 1.337,
+        "depth_soft": 0.8359,
+        "depth_hard": 0.829,
+        "HR_base": -0.4471,
+        "HR_dip": -0.4306,
+        "delta_HR": 0.0165,
+        "err_delta_HR": 0.0787
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=17.73 sep=0.3\" plx/e=13.3 pm=22.4(201.8\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 4877265084954805504,
+              "ra": 75.95525083154499,
+              "dec": -28.385543914682913,
+              "phot_g_mean_mag": 17.731176,
+              "bp_rp": 0.14862823,
+              "parallax": 1.1422316352988295,
+              "parallax_error": 0.0859818,
+              "pmra": 5.019866519148685,
+              "pmra_error": 0.074307166,
+              "pmdec": 21.86607602239989,
+              "pmdec_error": 0.082718015,
+              "sep_arcsec": 0.33
+            },
+            {
+              "source_id": 4877265080657453696,
+              "ra": 75.95238703096693,
+              "dec": -28.385373269675245,
+              "phot_g_mean_mag": 19.655224,
+              "bp_rp": 2.3313255,
+              "parallax": 1.000837568000538,
+              "parallax_error": 0.2931439,
+              "pmra": -0.7196071623087539,
+              "pmra_error": 0.26833048,
+              "pmdec": -3.8227517681761394,
+              "pmdec_error": 0.26806334,
+              "sep_arcsec": 8.76
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.439",
+              "recno": "190494",
+              "RAJ2000": "75.9552253",
+              "DEJ2000": "-28.3856426",
+              "Name": "J050349.25-282308.3",
+              "Type": "X",
+              "Rmag": "17.84",
+              "Bmag": "18.21",
+              "Comment": "jmG",
+              "R": "-",
+              "B": "-",
+              "z": "0.6",
+              "rName": "MQ",
+              "rz": "MQ",
+              "XName": "4XMM J050349.2-282307"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "WISEA J050349.25-282307.9",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.005",
+              "References": "1"
+            },
+            {
+              "Object Name": "WISEA J050348.58-282307.2",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.143",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J050349.76-282258.9",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.190",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J051541.3+010440",
+      "obs_id": "0010620101",
+      "pps_srcnum": 1,
+      "ra": 78.92242687248967,
+      "dec": 1.0779674265685673,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 101277395.1,
+        "duration": 300.0,
+        "grid": 100.0,
+        "depth_pn": 0.5876,
+        "sigma_pn": 23.34,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6601,
+            11.15
+          ],
+          "M2": [
+            0.6325,
+            12.44
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6325,
+        "sigma_mos": 12.44,
+        "r_pre": 5.50337,
+        "r_post": 5.57227,
+        "r_dip": 2.26981,
+        "med_out": 0.13098,
+        "sigma_out_rms": 11.8078,
+        "Z_red": 32.73,
+        "fracexp_min": 0.863,
+        "backv_ratio_max": 1.619,
+        "depth_soft": 0.5871,
+        "depth_hard": -0.0366,
+        "HR_base": -0.9974,
+        "HR_dip": -0.9935,
+        "delta_HR": 0.0039,
+        "err_delta_HR": 0.008
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=15.73 sep=0.6\" plx/e=41.1 pm=8.0(197.9\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 3233813338246568448,
+              "ra": 78.92257545184236,
+              "dec": 1.0778855527240834,
+              "phot_g_mean_mag": 15.729836,
+              "bp_rp": 0.9681368,
+              "parallax": 1.5244926983202312,
+              "parallax_error": 0.037050735,
+              "pmra": 5.420655386028634,
+              "pmra_error": 0.032761008,
+              "pmdec": -5.817761691467787,
+              "pmdec_error": 0.02327021,
+              "sep_arcsec": 0.61
+            },
+            {
+              "source_id": 3233813338245734912,
+              "ra": 78.92251746663733,
+              "dec": 1.0763659439710462,
+              "phot_g_mean_mag": 20.800999,
+              "bp_rp": 1.324398,
+              "parallax": 3.08496775478547,
+              "parallax_error": 1.2119718,
+              "pmra": -0.43617831047311995,
+              "pmra_error": 1.3746874,
+              "pmdec": 0.5477686280872929,
+              "pmdec_error": 1.1965835,
+              "sep_arcsec": 5.77
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2MASS J05154141+0104404",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.008",
+              "References": "1"
+            },
+            {
+              "Object Name": "WISEA J051541.41+010440.3",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.009",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J051541.35+010435.0",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.094",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J051541.48+010429.8",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.182",
+              "References": "0"
+            },
+            {
+              "Object Name": "SSTSL2 J051540.66+010434.0",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.210",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J132103.9+560956",
+      "obs_id": "0803500101",
+      "pps_srcnum": 1,
+      "ra": 200.266625108384,
+      "dec": 56.16569099395015,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 628701314.16,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.6927,
+        "sigma_pn": 27.49,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.7053,
+            16.29
+          ],
+          "M2": [
+            0.7163,
+            16.55
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7163,
+        "sigma_mos": 16.55,
+        "r_pre": 0.72967,
+        "r_post": 1.23649,
+        "r_dip": 0.22426,
+        "med_out": 0.7977,
+        "sigma_out_rms": 0.5823,
+        "Z_red": 0.93,
+        "fracexp_min": 0.808,
+        "backv_ratio_max": 1.388,
+        "depth_soft": 0.697,
+        "depth_hard": 0.6746,
+        "HR_base": -0.5579,
+        "HR_dip": -0.5329,
+        "delta_HR": 0.0251,
+        "err_delta_HR": 0.0467
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=17.27 sep=1.4\" plx/e=21.7 pm=10.8(138.2\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 1565395908719728384,
+              "ra": 200.26676092446573,
+              "dec": 56.16607850626146,
+              "phot_g_mean_mag": 17.27194,
+              "bp_rp": 0.44932938,
+              "parallax": 1.3066509766970549,
+              "parallax_error": 0.060093995,
+              "pmra": 6.783668654871392,
+              "pmra_error": 0.05222604,
+              "pmdec": -8.371747791092933,
+              "pmdec_error": 0.057889298,
+              "sep_arcsec": 1.42
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "V0496 UMa",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.027",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J132104.82+561009.7",
+              "Type": "*",
+              "Redshift": "0.000000",
+              "Separation": "0.250",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J130200.1+274658",
+      "obs_id": "0864560101",
+      "pps_srcnum": 1,
+      "ra": 195.5004592561121,
+      "dec": 27.78279109588785,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 710972771.21,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.6332,
+        "sigma_pn": 26.61,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6922,
+            12.69
+          ],
+          "M2": [
+            0.767,
+            13.79
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.767,
+        "sigma_mos": 13.79,
+        "r_pre": 0.24434,
+        "r_post": 0.26989,
+        "r_dip": 0.08962,
+        "med_out": 0.10443,
+        "sigma_out_rms": 2.2081,
+        "Z_red": 2.75,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.713,
+        "depth_soft": 0.6282,
+        "depth_hard": 1.7763,
+        "HR_base": -0.9905,
+        "HR_dip": -1.0201,
+        "delta_HR": -0.0296,
+        "err_delta_HR": 0.023
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J130200.1p274658_0864560101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "source_id": 1460744391988891264,
+              "ra": 195.50057526970633,
+              "dec": 27.782735989298192,
+              "phot_g_mean_mag": 18.006634,
+              "bp_rp": 0.9052439,
+              "parallax": 0.6543613702125475,
+              "parallax_error": 0.25324833,
+              "pmra": -0.2569413744417216,
+              "pmra_error": 0.23660225,
+              "pmdec": -0.32310077295470097,
+              "pmdec_error": 0.31570554,
+              "sep_arcsec": 0.42
+            },
+            {
+              "source_id": 1460744391987264256,
+              "ra": 195.49979410666066,
+              "dec": 27.782205152521176,
+              "phot_g_mean_mag": 22.17045,
+              "bp_rp": null,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 2.99
+            },
+            {
+              "source_id": 1460744391988891392,
+              "ra": 195.50135019136047,
+              "dec": 27.783224865694326,
+              "phot_g_mean_mag": 21.83647,
+              "bp_rp": 1.0868988,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 3.24
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "_r": "0.294",
+              "recno": "32097",
+              "PGC": "44947",
+              "HyperLEDA": "PGC044947",
+              "NED": "KUG 1259+280",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "13020015+2746579",
+              "SDSSph": "1237667444048855291",
+              "SDSSsp": "--",
+              "RAJ2000": "195.500542",
+              "DEJ2000": "27.782755",
+              "Fastrom": "0",
+              "MajAxis": "0.34",
+              "MinAxis": "0.167"
+            },
+            {
+              "_r": "100.872",
+              "recno": "61548",
+              "PGC": "126732",
+              "HyperLEDA": "PGC126732",
+              "NED": "",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "13020600+2745546",
+              "SDSSph": "1237667444048920652",
+              "SDSSsp": "--",
+              "RAJ2000": "195.525033",
+              "DEJ2000": "27.765117",
+              "Fastrom": "0",
+              "MajAxis": "0.145",
+              "MinAxis": "0.03"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "KUG 1259+280",
+              "Type": "G",
+              "Redshift": "0.023740",
+              "Separation": "0.007",
+              "References": "144"
+            },
+            {
+              "Object Name": "SDSS J130159.94+274702.7",
+              "Type": "G",
+              "Redshift": "0.255622",
+              "Separation": "0.087",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J044533.7-101204",
+      "obs_id": "0883770401",
+      "pps_srcnum": 1,
+      "ra": 71.39067283464726,
+      "dec": -10.201219657608368,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 794814594.29,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.9234,
+        "sigma_pn": 32.39,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9442,
+            14.67
+          ],
+          "M2": [
+            0.9358,
+            14.57
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.9442,
+        "sigma_mos": 14.67,
+        "r_pre": 0.22032,
+        "r_post": 0.24702,
+        "r_dip": 0.01688,
+        "med_out": 0.03088,
+        "sigma_out_rms": 9.1113,
+        "Z_red": 5.35,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.528,
+        "depth_soft": 0.9317,
+        "depth_hard": -1.4424,
+        "HR_base": -0.9929,
+        "HR_dip": -0.7755,
+        "delta_HR": 0.2174,
+        "err_delta_HR": 0.102
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J044533.7m101204_0883770401.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 3184692862434146048,
+              "ra": 71.39085627266479,
+              "dec": -10.201317781288644,
+              "phot_g_mean_mag": 20.15132,
+              "bp_rp": 1.2495918,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 0.74
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "132.302",
+              "recno": "92737",
+              "PGC": "981158",
+              "HyperLEDA": "PGC981158",
+              "NED": "2MASX J04452483-1011504",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "04452483-1011504",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "71.353542",
+              "DEJ2000": "-10.197333",
+              "Fastrom": "0",
+              "MajAxis": "0.182",
+              "MinAxis": "0.083"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J044533.81-101204.7",
+              "Type": "IrS",
+              "Redshift": "0.043700",
+              "Separation": "0.013",
+              "References": "3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J000256.3-300445",
+      "obs_id": "0041750101",
+      "pps_srcnum": 1,
+      "ra": 0.7348418733657783,
+      "dec": -30.079174991819755,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 140566852.81,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5288,
+        "sigma_pn": 18.82,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6003,
+            12.38
+          ],
+          "M2": [
+            0.5318,
+            3.5
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.6003,
+        "sigma_mos": 12.38,
+        "r_pre": 0.50546,
+        "r_post": 0.34162,
+        "r_dip": 0.16096,
+        "med_out": 0.13734,
+        "sigma_out_rms": 1.5118,
+        "Z_red": 2.76,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 2.996,
+        "depth_soft": 0.5171,
+        "depth_hard": 0.6686,
+        "HR_base": -0.8416,
+        "HR_dip": -0.8885,
+        "delta_HR": -0.0469,
+        "err_delta_HR": 0.0259
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J000256.3m300445_0041750101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "2MASS J00025638-3004447",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.006",
+              "References": "1"
+            },
+            {
+              "Object Name": "WISEA J000256.40-300444.8",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.010",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J071125.9+440404",
+      "obs_id": "0675230101",
+      "pps_srcnum": 1,
+      "ra": 107.85799588016619,
+      "dec": 44.06799108897682,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 450454572.72,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.9905,
+        "sigma_pn": 49.14,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9825,
+            26.76
+          ],
+          "M2": [
+            0.9668,
+            25.94
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.9825,
+        "sigma_mos": 26.76,
+        "r_pre": 0.73414,
+        "r_post": 0.70748,
+        "r_dip": 0.00675,
+        "med_out": 0.05898,
+        "sigma_out_rms": 8.3087,
+        "Z_red": 6.66,
+        "fracexp_min": 0.803,
+        "backv_ratio_max": 1.377,
+        "depth_soft": 0.9847,
+        "depth_hard": 1.0064,
+        "HR_base": -0.4713,
+        "HR_dip": -1.3517,
+        "delta_HR": -0.8803,
+        "err_delta_HR": 0.8519
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=16.76 sep=0.6\" plx/e=63.0 pm=25.1(251.5\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 950114317120915840,
+              "ra": 107.85822315739227,
+              "dec": 44.068032401679496,
+              "phot_g_mean_mag": 16.762499,
+              "bp_rp": 0.7281666,
+              "parallax": 4.676035211037666,
+              "parallax_error": 0.074235,
+              "pmra": -22.1597812487567,
+              "pmra_error": 0.07687261,
+              "pmdec": -11.731829563652111,
+              "pmdec_error": 0.063476026,
+              "sep_arcsec": 0.61
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "V0808 Aur",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.014",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J134144.6-005832",
+      "obs_id": "0841482101",
+      "pps_srcnum": 4,
+      "ra": 205.43589364791356,
+      "dec": -0.9755554488366854,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 697000546.37,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.5987,
+        "sigma_pn": 7.63,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8714,
+            6.29
+          ],
+          "M2": [
+            0.4888,
+            3.14
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.8714,
+        "sigma_mos": 6.29,
+        "r_pre": 0.13453,
+        "r_post": 0.11606,
+        "r_dip": 0.04658,
+        "med_out": 0.07426,
+        "sigma_out_rms": 0.5112,
+        "Z_red": 1.84,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 2.194,
+        "depth_soft": 0.6147,
+        "depth_hard": 0.2437,
+        "HR_base": -0.9378,
+        "HR_dip": -0.8815,
+        "delta_HR": 0.0563,
+        "err_delta_HR": 0.125
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 3661858914360014848,
+              "ra": 205.43548701148146,
+              "dec": -0.9757771421929635,
+              "phot_g_mean_mag": 20.06665,
+              "bp_rp": 0.81139755,
+              "parallax": -0.4154299273270562,
+              "parallax_error": 0.6544289,
+              "pmra": -0.0397731899183557,
+              "pmra_error": 0.7632873,
+              "pmdec": -0.22959231709786215,
+              "pmdec_error": 0.5044483,
+              "sep_arcsec": 1.67
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "1.667",
+              "recno": "654023",
+              "RAJ2000": "205.4354881",
+              "DEJ2000": "-0.9757781",
+              "Name": "TGN268Z169",
+              "Type": "AX",
+              "Rmag": "17.95",
+              "Bmag": "19.47",
+              "Comment": "paG",
+              "R": "1",
+              "B": "1",
+              "z": "0.147",
+              "rName": "2dF",
+              "rz": "LOZAGN",
+              "XName": "4XMM J134144.5-005832"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "WISEA J134144.52-005832.5",
+              "Type": "G",
+              "Redshift": "0.147635",
+              "Separation": "0.023",
+              "References": "17"
+            },
+            {
+              "Object Name": "SDSS J134145.32-005827.6",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.192",
+              "References": "0"
+            },
+            {
+              "Object Name": "SDSS J134144.47-005818.2",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.231",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J134144.23-005818.8",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.239",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J131223.4+173701",
+      "obs_id": "0200000101",
+      "pps_srcnum": 1,
+      "ra": 198.09760858630383,
+      "dec": 17.616944847758194,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 204849147.42,
+        "duration": 1200.0,
+        "grid": 100.0,
+        "depth_pn": 0.9393,
+        "sigma_pn": 20.35,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9898,
+            13.66
+          ],
+          "M2": [
+            0.9299,
+            11.15
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.9898,
+        "sigma_mos": 13.66,
+        "r_pre": 0.33466,
+        "r_post": 0.36537,
+        "r_dip": 0.02032,
+        "med_out": 0.19653,
+        "sigma_out_rms": 1.079,
+        "Z_red": 1.15,
+        "fracexp_min": 0.802,
+        "backv_ratio_max": 2.16,
+        "depth_soft": 0.905,
+        "depth_hard": 1.0185,
+        "HR_base": -0.3564,
+        "HR_dip": -1.2031,
+        "delta_HR": -0.8467,
+        "err_delta_HR": 0.363
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=19.53 sep=2.0\" plx/e=4.0 pm=4.9(10.2\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 3937217307886601088,
+              "ra": 198.09784319956913,
+              "dec": 17.61644165926819,
+              "phot_g_mean_mag": 19.527472,
+              "bp_rp": 0.5441189,
+              "parallax": 1.355040879893901,
+              "parallax_error": 0.33724818,
+              "pmra": 4.868505186734392,
+              "pmra_error": 0.28112555,
+              "pmdec": 0.28449866304217303,
+              "pmdec_error": 0.38445553,
+              "sep_arcsec": 1.98
+            },
+            {
+              "source_id": 3937217307885385728,
+              "ra": 198.0989322655958,
+              "dec": 17.617001428364738,
+              "phot_g_mean_mag": 19.484104,
+              "bp_rp": 0.64774513,
+              "parallax": -0.17046058974774897,
+              "parallax_error": 0.38209316,
+              "pmra": 0.3496658526086077,
+              "pmra_error": 0.40375227,
+              "pmdec": -0.0994230603829784,
+              "pmdec_error": 0.45782816,
+              "sep_arcsec": 4.55
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "4.552",
+              "recno": "617840",
+              "RAJ2000": "198.0989343",
+              "DEJ2000": "17.6170039",
+              "Name": "SDSS J131223.74+173701.2",
+              "Type": "Q",
+              "Rmag": "19.77",
+              "Bmag": "19.88",
+              "Comment": "gG",
+              "R": "1",
+              "B": "1",
+              "z": "2.427",
+              "rName": "DR16Q",
+              "rz": "DR16Q",
+              "XName": ""
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "SDSS J131223.48+173659.1",
+              "Type": "*",
+              "Redshift": "0.000033",
+              "Separation": "0.033",
+              "References": "7"
+            },
+            {
+              "Object Name": "WISEA J131223.71+173701.5",
+              "Type": "*",
+              "Redshift": "2.427053",
+              "Separation": "0.070",
+              "References": "6"
+            },
+            {
+              "Object Name": "SSTSL2 J131223.95+173704.3",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.137",
+              "References": "0"
+            },
+            {
+              "Object Name": "SDSS J131223.94+173652.6",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.186",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J045325.4-421339",
+      "obs_id": "0554740801",
+      "pps_srcnum": 1,
+      "ra": 73.35592262212037,
+      "dec": -42.22756647005736,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 353269498.89,
+        "duration": 1200.0,
+        "grid": 250.0,
+        "depth_pn": 0.8991,
+        "sigma_pn": 18.45,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8939,
+            6.9
+          ],
+          "M2": [
+            0.9776,
+            8.97
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.9776,
+        "sigma_mos": 8.97,
+        "r_pre": 0.53851,
+        "r_post": 0.31838,
+        "r_dip": 0.03212,
+        "med_out": 0.29688,
+        "sigma_out_rms": 0.5215,
+        "Z_red": 2.77,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 0.994,
+        "depth_soft": 0.8961,
+        "depth_hard": 0.9594,
+        "HR_base": -0.9215,
+        "HR_dip": -0.9686,
+        "delta_HR": -0.0471,
+        "err_delta_HR": 0.1788
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=20.11 sep=1.5\" plx/e=2.0 pm=7.7(10.6\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 4812069779207187712,
+              "ra": 73.35648313711062,
+              "dec": -42.2276408488587,
+              "phot_g_mean_mag": 20.107676,
+              "bp_rp": 0.5173111,
+              "parallax": 0.7462070771615147,
+              "parallax_error": 0.3704178,
+              "pmra": 2.977155780321385,
+              "pmra_error": 0.5551097,
+              "pmdec": 7.119715579977773,
+              "pmdec_error": 0.46908966,
+              "sep_arcsec": 1.52
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "RS Cae",
+              "Type": "V*",
+              "Redshift": "",
+              "Separation": "0.038",
+              "References": "4"
+            },
+            {
+              "Object Name": "WISEA J045325.12-421348.7",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.168",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J045324.46-421330.0",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.234",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J092826.7+300820",
+      "obs_id": "0862260201",
+      "pps_srcnum": 1,
+      "ra": 142.11143629828797,
+      "dec": 30.1389506879676,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 719731103.03,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5039,
+        "sigma_pn": 8.82,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.4753,
+            3.44
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.4753,
+        "sigma_mos": 3.44,
+        "r_pre": 0.09757,
+        "r_post": 0.10339,
+        "r_dip": 0.0484,
+        "med_out": 0.09098,
+        "sigma_out_rms": 0.5654,
+        "Z_red": 1.02,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.538,
+        "depth_soft": 0.4994,
+        "depth_hard": 0.62,
+        "HR_base": -0.8964,
+        "HR_dip": -0.9204,
+        "delta_HR": -0.024,
+        "err_delta_HR": 0.0652
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "source_id": 697356870437681152,
+              "ra": 142.11193378503214,
+              "dec": 30.139017147993517,
+              "phot_g_mean_mag": 19.918808,
+              "bp_rp": 0.8256092,
+              "parallax": 0.47439066130191215,
+              "parallax_error": 0.83588135,
+              "pmra": 1.3286668860568214,
+              "pmra_error": 0.85148937,
+              "pmdec": -1.2390500227920889,
+              "pmdec_error": 0.74747545,
+              "sep_arcsec": 1.57
+            },
+            {
+              "source_id": 697356870437681024,
+              "ra": 142.11235118455218,
+              "dec": 30.14096703715607,
+              "phot_g_mean_mag": 16.239952,
+              "bp_rp": 0.80216026,
+              "parallax": 0.4244766770668526,
+              "parallax_error": 0.07268249,
+              "pmra": 3.0997481976976458,
+              "pmra_error": 0.076644145,
+              "pmdec": -4.208427208349999,
+              "pmdec_error": 0.0679062,
+              "sep_arcsec": 7.8
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "1.566",
+              "recno": "331269",
+              "RAJ2000": "142.1119329",
+              "DEJ2000": "30.1390178",
+              "Name": "SDSS J092826.86+300820.4",
+              "Type": "AX",
+              "Rmag": "19.29",
+              "Bmag": "20.18",
+              "Comment": "paG",
+              "R": "-",
+              "B": "1",
+              "z": "0.28",
+              "rName": "DR16Q",
+              "rz": "DR16",
+              "XName": "4XMM J092826.8+300820"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "114.186",
+              "recno": "178049",
+              "PGC": "4089248",
+              "HyperLEDA": "SDSSJ092818.15+300845.8",
+              "NED": "SDSS J092818.14+300845.8",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "",
+              "SDSSph": "1237664879949971790",
+              "SDSSsp": "2185405311093860352",
+              "RAJ2000": "142.075688",
+              "DEJ2000": "30.146049",
+              "Fastrom": "0",
+              "MajAxis": "0.222",
+              "MinAxis": "0.169"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "WISEA J092826.87+300820.7",
+              "Type": "*",
+              "Redshift": "0.279595",
+              "Separation": "0.029",
+              "References": "5"
+            },
+            {
+              "Object Name": "GALEX 2736968124182039728",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.081",
+              "References": "1"
+            },
+            {
+              "Object Name": "SDSS J092826.54+300813.4",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.121",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J092826.96+300827.7",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.131",
+              "References": "0"
+            },
+            {
+              "Object Name": "SDSS J092826.36+300833.8",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.242",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J042749.5-670434",
+      "obs_id": "0801650301",
+      "pps_srcnum": 2,
+      "ra": 66.95627354236042,
+      "dec": -67.0762749274199,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 610135022.88,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.8474,
+        "sigma_pn": 10.74,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8729,
+            7.04
+          ],
+          "M2": [
+            0.7959,
+            7.23
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7959,
+        "sigma_mos": 7.23,
+        "r_pre": 0.0967,
+        "r_post": 0.11211,
+        "r_dip": 0.01476,
+        "med_out": 0.07128,
+        "sigma_out_rms": 1.2035,
+        "Z_red": 1.39,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.517,
+        "depth_soft": 0.4889,
+        "depth_hard": 0.9498,
+        "HR_base": 0.5557,
+        "HR_dip": -0.4879,
+        "delta_HR": -1.0436,
+        "err_delta_HR": 0.2515
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=17.73 sep=0.9\" plx/e=5.4 pm=12.5(78.1\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "source_id": 4656677385699742208,
+              "ra": 66.95685947442904,
+              "dec": -67.07640585049464,
+              "phot_g_mean_mag": 17.726036,
+              "bp_rp": 0.92023087,
+              "parallax": 0.3694464002750385,
+              "parallax_error": 0.06787054,
+              "pmra": 12.52972527543513,
+              "pmra_error": 0.100960344,
+              "pmdec": 0.3589605453918353,
+              "pmdec_error": 0.12469237,
+              "sep_arcsec": 0.95
+            },
+            {
+              "source_id": 4656677385698128768,
+              "ra": 66.95224762016781,
+              "dec": -67.07586998379928,
+              "phot_g_mean_mag": 20.963974,
+              "bp_rp": 1.5872669,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 5.83
+            },
+            {
+              "source_id": 4656677381401214080,
+              "ra": 66.9601646963548,
+              "dec": -67.07553869002156,
+              "phot_g_mean_mag": 19.02914,
+              "bp_rp": 0.922163,
+              "parallax": -0.14952922020517403,
+              "parallax_error": 0.17040287,
+              "pmra": 1.5709419891944914,
+              "pmra_error": 0.24058178,
+              "pmdec": -0.19525535102359387,
+              "pmdec_error": 0.28571257,
+              "sep_arcsec": 6.07
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J042749.72-670434.7",
+              "Type": "UvS",
+              "Redshift": "0.001300",
+              "Separation": "0.021",
+              "References": "9"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J023611.4-521915",
+      "obs_id": "0098810101",
+      "pps_srcnum": 2,
+      "ra": 39.04768125285433,
+      "dec": -52.32097187573712,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 92304604.45,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.9592,
+        "sigma_pn": 29.08,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.9514,
+            15.79
+          ],
+          "M2": [
+            0.9559,
+            16.73
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.9559,
+        "sigma_mos": 16.73,
+        "r_pre": 0.283,
+        "r_post": 0.29015,
+        "r_dip": 0.01153,
+        "med_out": 0.15693,
+        "sigma_out_rms": 1.1973,
+        "Z_red": 1.18,
+        "fracexp_min": 0.804,
+        "backv_ratio_max": 2.031,
+        "depth_soft": 0.9519,
+        "depth_hard": 0.9827,
+        "HR_base": -0.5218,
+        "HR_dip": -0.7966,
+        "delta_HR": -0.2748,
+        "err_delta_HR": 0.2487
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=19.35 sep=1.6\" plx/e=12.9 pm=2.6(8.6\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 4744804750196738560,
+              "ra": 39.04767609962196,
+              "dec": -52.32052610338756,
+              "phot_g_mean_mag": 19.351036,
+              "bp_rp": 1.1579819,
+              "parallax": 3.009162493042695,
+              "parallax_error": 0.2326403,
+              "pmra": -0.6260163945480514,
+              "pmra_error": 0.20229878,
+              "pmdec": 2.557014852882388,
+              "pmdec_error": 0.23120615,
+              "sep_arcsec": 1.6
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WW Hor",
+              "Type": "!V*",
+              "Redshift": "",
+              "Separation": "0.026",
+              "References": "5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J002111.2-084140",
+      "obs_id": "0200630201",
+      "pps_srcnum": 1,
+      "ra": 5.29692986391409,
+      "dec": -8.694433411154598,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 219981210.83,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.7004,
+        "sigma_pn": 20.42,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6947,
+            11.68
+          ],
+          "M2": [
+            0.6441,
+            10.45
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.6947,
+        "sigma_mos": 11.68,
+        "r_pre": 0.10507,
+        "r_post": 0.13617,
+        "r_dip": 0.03147,
+        "med_out": 0.06765,
+        "sigma_out_rms": 1.569,
+        "Z_red": 1.51,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.299,
+        "depth_soft": 0.6949,
+        "depth_hard": 0.877,
+        "HR_base": -0.9236,
+        "HR_dip": -0.9685,
+        "delta_HR": -0.0449,
+        "err_delta_HR": 0.0507
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J002111.2m084140_0200630201.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "WISEA J002111.29-084140.9",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.019",
+              "References": "2"
+            },
+            {
+              "Object Name": "2MASS J00211134-0841402",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.021",
+              "References": "5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J132718.8-311042",
+      "obs_id": "0744930201",
+      "pps_srcnum": 1,
+      "ra": 201.82846064152108,
+      "dec": -31.178382297001605,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 524279003.14,
+        "duration": 9600.0,
+        "grid": 250.0,
+        "depth_pn": 0.5058,
+        "sigma_pn": 14.6,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.5092,
+            7.79
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.5092,
+        "sigma_mos": 7.79,
+        "r_pre": 0.19119,
+        "r_post": 0.21318,
+        "r_dip": 0.09449,
+        "med_out": 0.17279,
+        "sigma_out_rms": 0.3194,
+        "Z_red": 2.34,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 1.66,
+        "depth_soft": 0.4813,
+        "depth_hard": 1.1517,
+        "HR_base": -0.9302,
+        "HR_dip": -1.0214,
+        "delta_HR": -0.0912,
+        "err_delta_HR": 0.0225
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J132718.8m311042_0744930201.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "_r": "141.256",
+              "recno": "59177",
+              "PGC": "98154",
+              "HyperLEDA": "PGC098154",
+              "NED": "",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "201.806029",
+              "DEJ2000": "-31.14416",
+              "Fastrom": "0",
+              "MajAxis": "0.178",
+              "MinAxis": "0.112"
+            },
+            {
+              "_r": "123.573",
+              "recno": "59180",
+              "PGC": "98177",
+              "HyperLEDA": "PGC098177",
+              "NED": "",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "13271940-3108390",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "201.830849",
+              "DEJ2000": "-31.144117",
+              "Fastrom": "0",
+              "MajAxis": "0.105",
+              "MinAxis": "0.105"
+            },
+            {
+              "_r": "160.032",
+              "recno": "202690",
+              "PGC": "6735823",
+              "HyperLEDA": "WINGSJ132726.60-310837.0",
+              "NED": "",
+              "NEDD": "",
+              "IRAS": "",
+              "_2MASS": "",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "201.86084",
+              "DEJ2000": "-31.14362",
+              "Fastrom": "0",
+              "MajAxis": "--",
+              "MinAxis": "--"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "WISEA J132719.10-311041.4",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.060",
+              "References": "0"
+            },
+            {
+              "Object Name": "1RXS J132719.4-311042",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.122",
+              "References": "2"
+            },
+            {
+              "Object Name": "2MASS J13271966-3110394",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.185",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J13271829-3110516",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.195",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J13271921-3110531",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.200",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J023448.7-441933",
+      "obs_id": "0931791301",
+      "pps_srcnum": 2,
+      "ra": 38.702955209018015,
+      "dec": -44.32595289565488,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 818467703.23,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.7868,
+        "sigma_pn": 14.79,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8445,
+            8.38
+          ],
+          "M2": [
+            0.8238,
+            8.2
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.8445,
+        "sigma_mos": 8.38,
+        "r_pre": 0.08134,
+        "r_post": 0.1136,
+        "r_dip": 0.01734,
+        "med_out": 0.03064,
+        "sigma_out_rms": 3.1161,
+        "Z_red": 2.22,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 3.621,
+        "depth_soft": 0.8075,
+        "depth_hard": -0.1341,
+        "HR_base": -0.9625,
+        "HR_dip": -0.7975,
+        "delta_HR": 0.1649,
+        "err_delta_HR": 0.1239
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J023448.7m441933_0931791301.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "LCRS B023255.5-443236",
+              "Type": "G",
+              "Redshift": "0.017500",
+              "Separation": "0.010",
+              "References": "2"
+            },
+            {
+              "Object Name": "eRASSU J023448.9-441931",
+              "Type": "XrayS",
+              "Redshift": "0.017500",
+              "Separation": "0.055",
+              "References": "17"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J053108.4-690924",
+      "obs_id": "0690744601",
+      "pps_srcnum": 1,
+      "ra": 82.78506765732976,
+      "dec": -69.15667768252969,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 466319105.03,
+        "duration": 600.0,
+        "grid": 100.0,
+        "depth_pn": 0.6818,
+        "sigma_pn": 8.58,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.5453,
+            3.74
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.5453,
+        "sigma_mos": 3.74,
+        "r_pre": 0.3031,
+        "r_post": 0.33754,
+        "r_dip": 0.09646,
+        "med_out": 0.16731,
+        "sigma_out_rms": 0.6071,
+        "Z_red": 2.23,
+        "fracexp_min": 0.82,
+        "backv_ratio_max": 1.836,
+        "depth_soft": 0.6519,
+        "depth_hard": 0.6861,
+        "HR_base": 0.7486,
+        "HR_dip": 0.725,
+        "delta_HR": -0.0236,
+        "err_delta_HR": 0.1628
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J053108.4m690924_0690744601.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "2MASS J05310844-6909235",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.009",
+              "References": "5"
+            },
+            {
+              "Object Name": "WISEA J053109.54-690922.8",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.102",
+              "References": "0"
+            },
+            {
+              "Object Name": "2MASS J05310980-6909229",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.125",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J053106.02-690931.7",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.248",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J040731.6-570024",
+      "obs_id": "0854590901",
+      "pps_srcnum": 1,
+      "ra": 61.881939128895034,
+      "dec": -57.006878744535484,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 699933872.11,
+        "duration": 1200.0,
+        "grid": 250.0,
+        "depth_pn": 0.5541,
+        "sigma_pn": 7.48,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.5502,
+            4.39
+          ],
+          "M2": [
+            0.6916,
+            5.59
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6916,
+        "sigma_mos": 5.59,
+        "r_pre": 0.23935,
+        "r_post": 0.22057,
+        "r_dip": 0.09835,
+        "med_out": 0.12913,
+        "sigma_out_rms": 0.6209,
+        "Z_red": 1.36,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.49,
+        "depth_soft": 0.5007,
+        "depth_hard": 0.7255,
+        "HR_base": -0.5244,
+        "HR_dip": -0.7071,
+        "delta_HR": -0.1828,
+        "err_delta_HR": 0.1033
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "0.691",
+              "recno": "186540",
+              "RAJ2000": "61.8821647",
+              "DEJ2000": "-57.0070263",
+              "Name": "Gaia 4682464743003293312",
+              "Type": "X",
+              "Rmag": "20.06",
+              "Bmag": "20.97",
+              "Comment": "jG",
+              "R": "-",
+              "B": "-",
+              "z": "2.13",
+              "rName": "GAIA3",
+              "rz": "GAIA3",
+              "XName": "4XMM J040731.7-570024"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J040731.70-570025.2",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.009",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J193835.7-461255",
+      "obs_id": "0404710401",
+      "pps_srcnum": 1,
+      "ra": 294.6489013508318,
+      "dec": -46.21545869524248,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 276044304.49,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.6927,
+        "sigma_pn": 15.38,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.6818,
+            8.31
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6818,
+        "sigma_mos": 8.31,
+        "r_pre": 0.30889,
+        "r_post": 0.23614,
+        "r_dip": 0.07257,
+        "med_out": 0.17229,
+        "sigma_out_rms": 0.7575,
+        "Z_red": 1.85,
+        "fracexp_min": 0.839,
+        "backv_ratio_max": 1.4,
+        "depth_soft": 0.7002,
+        "depth_hard": 0.6501,
+        "HR_base": -0.6726,
+        "HR_dip": -0.628,
+        "delta_HR": 0.0446,
+        "err_delta_HR": 0.0817
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J193835.7m461255_0404710401.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "QS Tel",
+              "Type": "V*",
+              "Redshift": "",
+              "Separation": "0.033",
+              "References": "7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J131145.6-343030",
+      "obs_id": "0820860101",
+      "pps_srcnum": 1,
+      "ra": 197.94037203703473,
+      "dec": -34.50845251938218,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 634667790.82,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.6254,
+        "sigma_pn": 6.83,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.7335,
+            4.65
+          ],
+          "M2": [
+            0.7874,
+            5.71
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7874,
+        "sigma_mos": 5.71,
+        "r_pre": 0.08606,
+        "r_post": 0.09562,
+        "r_dip": 0.03224,
+        "med_out": 0.03073,
+        "sigma_out_rms": 1.7172,
+        "Z_red": 1.69,
+        "fracexp_min": 0.808,
+        "backv_ratio_max": 3.005,
+        "depth_soft": 0.678,
+        "depth_hard": 0.4817,
+        "HR_base": -0.4515,
+        "HR_dip": -0.2435,
+        "delta_HR": 0.208,
+        "err_delta_HR": 0.1859
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=20.44 sep=0.4\" plx/e=2.0 pm=8.0(4.6\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 6179115508262195200,
+              "ra": 197.94050550830738,
+              "dec": -34.50843790660204,
+              "phot_g_mean_mag": 20.442053,
+              "bp_rp": 0.74237823,
+              "parallax": 1.931193654662938,
+              "parallax_error": 0.96978694,
+              "pmra": -6.133366846443237,
+              "pmra_error": 1.6038225,
+              "pmdec": -5.144624360003818,
+              "pmdec_error": 0.68382925,
+              "sep_arcsec": 0.4
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 4,
+          "rows": [
+            {
+              "Object Name": "PSR J1311-3430",
+              "Type": "SNR",
+              "Redshift": "",
+              "Separation": "0.007",
+              "References": "4"
+            },
+            {
+              "Object Name": "SWXRT J131145.3-343031",
+              "Type": "UvES",
+              "Redshift": "",
+              "Separation": "0.079",
+              "References": "1"
+            },
+            {
+              "Object Name": "CXOU J131145.7-343030",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.128",
+              "References": "3"
+            },
+            {
+              "Object Name": "WISEA J131145.95-343041.4",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.191",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J054002.3-755418",
+      "obs_id": "0872391401",
+      "pps_srcnum": 2,
+      "ra": 85.00982566488692,
+      "dec": -75.9052097876047,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 727800104.01,
+        "duration": 1200.0,
+        "grid": 250.0,
+        "depth_pn": 0.821,
+        "sigma_pn": 7.26,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.5759,
+            3.17
+          ],
+          "M2": [
+            0.7578,
+            4.74
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.7578,
+        "sigma_mos": 4.74,
+        "r_pre": 0.09927,
+        "r_post": 0.10511,
+        "r_dip": 0.01777,
+        "med_out": 0.07335,
+        "sigma_out_rms": 0.9787,
+        "Z_red": 1.49,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.786,
+        "depth_soft": 0.9118,
+        "depth_hard": 0.5704,
+        "HR_base": -0.4677,
+        "HR_dip": 0.2773,
+        "delta_HR": 0.7449,
+        "err_delta_HR": 0.4494
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=20.19 sep=1.8\" plx/e=0.2 pm=13.5(15.4\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 4648562676357022208,
+              "ra": 85.00788155695436,
+              "dec": -75.90535133129045,
+              "phot_g_mean_mag": 20.189306,
+              "bp_rp": 0.8079014,
+              "parallax": 0.10637818673130947,
+              "parallax_error": 0.4439259,
+              "pmra": 9.267156619865347,
+              "pmra_error": 0.5339419,
+              "pmdec": 9.748969385935958,
+              "pmdec_error": 0.6946323,
+              "sep_arcsec": 1.78
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "WISEA J054005.22-755423.4",
+              "Type": "IrS",
+              "Redshift": "",
+              "Separation": "0.191",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J014100.5-675327",
+      "obs_id": "0148440101",
+      "pps_srcnum": 1,
+      "ra": 25.25212612987936,
+      "dec": -67.89098365417674,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 156478677.7,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.5091,
+        "sigma_pn": 7.5,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.4884,
+            3.71
+          ],
+          "M2": [
+            0.6346,
+            5.41
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6346,
+        "sigma_mos": 5.41,
+        "r_pre": 0.12417,
+        "r_post": 0.12186,
+        "r_dip": 0.05983,
+        "med_out": 0.09622,
+        "sigma_out_rms": 0.6192,
+        "Z_red": 1.08,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 3.5,
+        "depth_soft": 0.5326,
+        "depth_hard": 0.2689,
+        "HR_base": -0.8057,
+        "HR_dip": -0.7118,
+        "delta_HR": 0.0938,
+        "err_delta_HR": 0.081
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=17.21 sep=0.4\" plx/e=150.5 pm=50.3(556.2\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 4697621824327141248,
+              "ra": 25.252211972007007,
+              "dec": -67.89087690061912,
+              "phot_g_mean_mag": 17.2134,
+              "bp_rp": 0.79006577,
+              "parallax": 7.716283530960999,
+              "parallax_error": 0.05125997,
+              "pmra": 46.30422933128871,
+              "pmra_error": 0.06645148,
+              "pmdec": 19.57885592908748,
+              "pmdec_error": 0.061260544,
+              "sep_arcsec": 0.4
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "BL Hyi",
+              "Type": "V*",
+              "Redshift": "",
+              "Separation": "0.004",
+              "References": "15"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J123103.2+110645",
+      "obs_id": "0306630101",
+      "pps_srcnum": 2,
+      "ra": 187.76371187635738,
+      "dec": 11.112492238918444,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 2,
+      "top_event": {
+        "t_start": 250908516.71,
+        "duration": 4800.0,
+        "grid": 250.0,
+        "depth_pn": 0.6066,
+        "sigma_pn": 9.34,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.5001,
+            3.16
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.5001,
+        "sigma_mos": 3.16,
+        "r_pre": 0.07044,
+        "r_post": 0.08706,
+        "r_dip": 0.02771,
+        "med_out": 0.05605,
+        "sigma_out_rms": 0.4836,
+        "Z_red": 1.49,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 2.599,
+        "depth_soft": 0.5985,
+        "depth_hard": null,
+        "HR_base": -1.018,
+        "HR_dip": -1.059,
+        "delta_HR": -0.041,
+        "err_delta_HR": 0.086
+      },
+      "verdict": "REJECT_KNOWN_AGN_VARIABILITY",
+      "reason": "Known AGN/QSO ( , MQ=1)",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "3.75",
+              "recno": "561826",
+              "RAJ2000": "187.7635038",
+              "DEJ2000": "11.1135133",
+              "Name": "SDSS J123103.24+110648.6",
+              "Type": "NX",
+              "Rmag": "19.72",
+              "Bmag": "21.11",
+              "Comment": "jma",
+              "R": "-",
+              "B": "-",
+              "z": "0.118",
+              "rName": "DR16",
+              "rz": "DR16Q",
+              "XName": "4XMM J123103.2+110648"
+            }
+          ]
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "SDSS J123103.23+110648.6",
+              "Type": "G",
+              "Redshift": "0.117716",
+              "Separation": "0.062",
+              "References": "30"
+            },
+            {
+              "Object Name": "WISEA J123103.24+110636.2",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.158",
+              "References": "0"
+            },
+            {
+              "Object Name": "WISEA J123103.30+110656.7",
+              "Type": "G",
+              "Redshift": "",
+              "Separation": "0.197",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J041133.5-090729",
+      "obs_id": "0886210301",
+      "pps_srcnum": 2,
+      "ra": 62.88969607809945,
+      "dec": -9.124976038736431,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 775742691.63,
+        "duration": 4800.0,
+        "grid": 100.0,
+        "depth_pn": 0.5145,
+        "sigma_pn": 7.7,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.5354,
+            4.98
+          ],
+          "M2": [
+            0.3995,
+            3.34
+          ]
+        },
+        "best_mos": "M1",
+        "depth_mos": 0.5354,
+        "sigma_mos": 4.98,
+        "r_pre": 0.07294,
+        "r_post": 0.07753,
+        "r_dip": 0.03541,
+        "med_out": 0.03031,
+        "sigma_out_rms": 1.4469,
+        "Z_red": 1.03,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 1.526,
+        "depth_soft": 0.5102,
+        "depth_hard": 0.5205,
+        "HR_base": -0.3751,
+        "HR_dip": -0.3843,
+        "delta_HR": -0.0091,
+        "err_delta_HR": 0.0978
+      },
+      "verdict": "REJECT_GAIA_FOREGROUND_STAR",
+      "reason": "Gaia G=18.93 sep=1.6\" plx/e=7.3 pm=6.2(24.9\u03c3) ( )",
+      "dossier_png": null,
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "source_id": 3192424211588236288,
+              "ra": 62.89012579162878,
+              "dec": -9.124881754265685,
+              "phot_g_mean_mag": 18.92943,
+              "bp_rp": 0.6420765,
+              "parallax": 1.4829062385170395,
+              "parallax_error": 0.20428362,
+              "pmra": 5.992306973149469,
+              "pmra_error": 0.17532873,
+              "pmdec": -1.6475962639630386,
+              "pmdec_error": 0.17820686,
+              "sep_arcsec": 1.56
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 2,
+          "rows": [
+            {
+              "Object Name": "AT 2017cbw",
+              "Type": "VisS",
+              "Redshift": "",
+              "Separation": "0.026",
+              "References": "1"
+            },
+            {
+              "Object Name": "GALEXASC J041133.67-090728.6",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.041",
+              "References": "0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J132943.3+471134",
+      "obs_id": "0303420201",
+      "pps_srcnum": 5,
+      "ra": 202.43059268343137,
+      "dec": 47.19303198298877,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 264869802.67,
+        "duration": 9600.0,
+        "grid": 100.0,
+        "depth_pn": 0.5627,
+        "sigma_pn": 9.67,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.6059,
+            4.25
+          ],
+          "M2": [
+            0.5925,
+            4.64
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.5925,
+        "sigma_mos": 4.64,
+        "r_pre": 0.06704,
+        "r_post": 0.06805,
+        "r_dip": 0.02931,
+        "med_out": 0.06775,
+        "sigma_out_rms": 0.3825,
+        "Z_red": 1.44,
+        "fracexp_min": 0.801,
+        "backv_ratio_max": 2.118,
+        "depth_soft": 0.5722,
+        "depth_hard": -1.2931,
+        "HR_base": -0.9896,
+        "HR_dip": -0.9454,
+        "delta_HR": 0.0442,
+        "err_delta_HR": 0.0468
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J132943.3p471134_0303420201.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "source_id": 1551988670087680768,
+              "ra": 202.42919156565188,
+              "dec": 47.19322864477029,
+              "phot_g_mean_mag": 20.482586,
+              "bp_rp": 0.43912506,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 3.5
+            },
+            {
+              "source_id": 1551988670087681024,
+              "ra": 202.42906641113586,
+              "dec": 47.193062394307404,
+              "phot_g_mean_mag": 20.40963,
+              "bp_rp": 0.28151894,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 3.74
+            },
+            {
+              "source_id": 1551988670088947072,
+              "ra": 202.43168061582256,
+              "dec": 47.19229048036059,
+              "phot_g_mean_mag": 20.987709,
+              "bp_rp": 0.41462326,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 3.77
+            },
+            {
+              "source_id": 1551988670090000000,
+              "ra": 202.42866894354168,
+              "dec": 47.19421955457094,
+              "phot_g_mean_mag": 20.981468,
+              "bp_rp": -0.16667366,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 6.36
+            },
+            {
+              "source_id": 1551988635730253440,
+              "ra": 202.428710619539,
+              "dec": 47.19078735599368,
+              "phot_g_mean_mag": 20.960354,
+              "bp_rp": 0.87319756,
+              "parallax": null,
+              "parallax_error": null,
+              "pmra": null,
+              "pmra_error": null,
+              "pmdec": null,
+              "pmdec_error": null,
+              "sep_arcsec": 9.3
+            }
+          ]
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "_r": "95.596",
+              "recno": "33954",
+              "PGC": "47404",
+              "HyperLEDA": "NGC5194",
+              "NED": "MESSIER 051a",
+              "NEDD": "MESSIER 051a",
+              "IRAS": "NGC 5194",
+              "_2MASS": "M51A",
+              "SDSSph": "--",
+              "SDSSsp": "--",
+              "RAJ2000": "202.469547",
+              "DEJ2000": "47.195151",
+              "Fastrom": "0",
+              "MajAxis": "6.854",
+              "MinAxis": "5.834"
+            }
+          ]
+        },
+        "ned": {
+          "status": "OK",
+          "n": 5,
+          "rows": [
+            {
+              "Object Name": "2CXO J132943.3+471134",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.006",
+              "References": "3"
+            },
+            {
+              "Object Name": "CXOGSG J132943.3+471134",
+              "Type": "HII",
+              "Redshift": "",
+              "Separation": "0.011",
+              "References": "12"
+            },
+            {
+              "Object Name": "MESSIER 051:[HL2008] 059647",
+              "Type": "*Cl",
+              "Redshift": "",
+              "Separation": "0.027",
+              "References": "1"
+            },
+            {
+              "Object Name": "MESSIER 051:[HL2008] 058733",
+              "Type": "*Cl",
+              "Redshift": "",
+              "Separation": "0.030",
+              "References": "1"
+            },
+            {
+              "Object Name": "MESSIER 051:[HL2008] 058595",
+              "Type": "*Cl",
+              "Redshift": "",
+              "Separation": "0.039",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J142329.1+041017",
+      "obs_id": "0861260301",
+      "pps_srcnum": 2,
+      "ra": 215.87129226625657,
+      "dec": 4.171561957389908,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 727988137.13,
+        "duration": 2400.0,
+        "grid": 100.0,
+        "depth_pn": 0.5872,
+        "sigma_pn": 5.48,
+        "n_cams": 2,
+        "confirming_mos": {
+          "M2": [
+            0.6663,
+            3.88
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 0.6663,
+        "sigma_mos": 3.88,
+        "r_pre": 0.21133,
+        "r_post": 0.08802,
+        "r_dip": 0.03633,
+        "med_out": 0.0389,
+        "sigma_out_rms": 2.4032,
+        "Z_red": 1.51,
+        "fracexp_min": 0.803,
+        "backv_ratio_max": 2.755,
+        "depth_soft": 0.621,
+        "depth_hard": 0.0695,
+        "HR_base": -0.9052,
+        "HR_dip": -0.7823,
+        "delta_HR": 0.1229,
+        "err_delta_HR": 0.1504
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J142329.1p041017_0861260301.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 3,
+          "rows": [
+            {
+              "Object Name": "WISEA J142329.04+041017.6",
+              "Type": "*",
+              "Redshift": "",
+              "Separation": "0.015",
+              "References": "0"
+            },
+            {
+              "Object Name": "GALEXASC J142329.08+041016.9",
+              "Type": "UvS",
+              "Redshift": "",
+              "Separation": "0.025",
+              "References": "0"
+            },
+            {
+              "Object Name": "1RXS J142329.0+041022",
+              "Type": "XrayS",
+              "Redshift": "",
+              "Separation": "0.086",
+              "References": "1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "iauname": "5XMM J111715.9+175741",
+      "obs_id": "0693300101",
+      "pps_srcnum": 1,
+      "ra": 169.31643631965542,
+      "dec": 17.961558597857433,
+      "queue": "1B_HIGHLAT_VAR",
+      "n_dip_epochs": 1,
+      "top_event": {
+        "t_start": 453896478.05,
+        "duration": 2400.0,
+        "grid": 250.0,
+        "depth_pn": 0.9525,
+        "sigma_pn": 14.82,
+        "n_cams": 3,
+        "confirming_mos": {
+          "M1": [
+            0.8803,
+            4.78
+          ],
+          "M2": [
+            1.0079,
+            5.37
+          ]
+        },
+        "best_mos": "M2",
+        "depth_mos": 1.0079,
+        "sigma_mos": 5.37,
+        "r_pre": 0.11345,
+        "r_post": 0.12857,
+        "r_dip": 0.00539,
+        "med_out": 0.02557,
+        "sigma_out_rms": 3.0359,
+        "Z_red": 2.74,
+        "fracexp_min": 0.8,
+        "backv_ratio_max": 1.924,
+        "depth_soft": 0.9693,
+        "depth_hard": 0.3199,
+        "HR_base": -0.9453,
+        "HR_dip": -0.2332,
+        "delta_HR": 0.7122,
+        "err_delta_HR": 0.8289
+      },
+      "verdict": "TIER2_VET_INCOMPLETE",
+      "reason": "SIMBAD or Gaia API error",
+      "dossier_png": "data/xcube/lead1_xmm_dips/dossiers/5XMM_J111715.9p175741_0693300101.png",
+      "vet": {
+        "simbad": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "gaia": {
+          "status": "ERROR",
+          "rows": []
+        },
+        "vizier_cv": {
+          "status": "ERROR",
+          "error": "Multiple tables found: table id should be set via the table_id= argument. The available tables are B_cb_cbdata, B_cb_lmxbdata, B_cb_pcbdata, or integers less than 3.",
+          "rows": []
+        },
+        "vizier_mq": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "vizier_hecate": {
+          "status": "OK",
+          "n": 0,
+          "rows": []
+        },
+        "ned": {
+          "status": "OK",
+          "n": 1,
+          "rows": [
+            {
+              "Object Name": "DP Leo",
+              "Type": "V*",
+              "Redshift": "-0.000302",
+              "Separation": "0.009",
+              "References": "13"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

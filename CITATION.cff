@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Two Unreported Extragalactic X-Ray Occultations in 5XMM-DR15: Data & Code Release"
+message: "If you use these light-curve pipelines, audit tables, or figures, please cite this release."
+type: dataset
+authors:
+  - family-names: Charriez
+    given-names: Raphael
+date-released: 2026-12-19
+version: 1.0.0
+doi: 10.5281/zenodo.25418321
+repository-code: "https://github.com/raphaelcharriez/xmm-extragalactic-eclipses"
+url: "https://doi.org/10.5281/zenodo.25418321"
+license: CC-BY-4.0
+keywords:
+  - XMM-Newton
+  - Chandra
+  - Ultraluminous X-ray sources
+  - Eclipsing X-ray binaries
+  - NGC 4449
+  - NGC 2403

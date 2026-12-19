@@ -1,0 +1,328 @@
+{
+  "gate_pass": true,
+  "ngc55_recovered": true,
+  "lmxb_eclipse_recovered": true,
+  "controls": [
+    {
+      "label": "NGC55_ULX_Stobbart2004",
+      "obs_id": "0028740201",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 20829,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 1652,
+          "dt_native": 20.0
+        },
+        "M2": {
+          "n_raw": 1652,
+          "dt_native": 20.0
+        }
+      },
+      "audit": {
+        "tested": 1090,
+        "pn_pass": 3,
+        "both_pass": 3
+      },
+      "n_events": 1,
+      "top_events": [
+        {
+          "t_start": 122164053.81,
+          "duration": 600.0,
+          "grid": 250.0,
+          "depth_pn": 0.5113,
+          "sigma_pn": 11.74,
+          "n_cams": 3,
+          "confirming_mos": {
+            "M1": [
+              0.535,
+              7.5
+            ],
+            "M2": [
+              0.4891,
+              6.38
+            ]
+          },
+          "best_mos": "M1",
+          "depth_mos": 0.535,
+          "sigma_mos": 7.5,
+          "r_pre": 1.63071,
+          "r_post": 1.21352,
+          "r_dip": 0.593,
+          "med_out": 1.44949,
+          "sigma_out_rms": 0.1367,
+          "Z_red": 2.87,
+          "fracexp_min": 0.809,
+          "backv_ratio_max": 1.22,
+          "depth_soft": 0.4677,
+          "depth_hard": 0.753,
+          "HR_base": -0.6944,
+          "HR_dip": -0.8455,
+          "delta_HR": -0.1512,
+          "err_delta_HR": 0.0419
+        }
+      ]
+    },
+    {
+      "label": "NGC55_ULX_2001b",
+      "obs_id": "0028740101",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 19391,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 1031,
+          "dt_native": 30.0
+        },
+        "M2": {
+          "n_raw": 1031,
+          "dt_native": 30.0
+        }
+      },
+      "audit": {
+        "tested": 980,
+        "pn_pass": 1,
+        "both_pass": 1
+      },
+      "n_events": 1,
+      "top_events": [
+        {
+          "t_start": 122189058.79,
+          "duration": 300.0,
+          "grid": 100.0,
+          "depth_pn": 0.5156,
+          "sigma_pn": 6.49,
+          "n_cams": 2,
+          "confirming_mos": {
+            "M1": [
+              0.5834,
+              4.78
+            ]
+          },
+          "best_mos": "M1",
+          "depth_mos": 0.5834,
+          "sigma_mos": 4.78,
+          "r_pre": 0.69016,
+          "r_post": 0.84044,
+          "r_dip": 0.33429,
+          "med_out": 0.69889,
+          "sigma_out_rms": 0.218,
+          "Z_red": 2.96,
+          "fracexp_min": 0.808,
+          "backv_ratio_max": 1.205,
+          "depth_soft": 0.496,
+          "depth_hard": 0.6179,
+          "HR_base": -0.6744,
+          "HR_dip": -0.7431,
+          "delta_HR": -0.0686,
+          "err_delta_HR": 0.0916
+        }
+      ]
+    },
+    {
+      "label": "NGC55_ULX_2010",
+      "obs_id": "0655050101",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 85506,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 4196,
+          "dt_native": 30.0
+        },
+        "M2": {
+          "n_raw": 4195,
+          "dt_native": 30.0
+        }
+      },
+      "audit": {
+        "tested": 4456,
+        "pn_pass": 0,
+        "both_pass": 0
+      },
+      "n_events": 0,
+      "top_events": []
+    },
+    {
+      "label": "NGC55_ULX_2020",
+      "obs_id": "0864810101",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 88742,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 4381,
+          "dt_native": 30.0
+        },
+        "M2": {
+          "n_raw": 4381,
+          "dt_native": 30.0
+        }
+      },
+      "audit": {
+        "tested": 4602,
+        "pn_pass": 0,
+        "both_pass": 0
+      },
+      "n_events": 0,
+      "top_events": []
+    },
+    {
+      "label": "XTE_J1710_281_LMXB",
+      "obs_id": "0206990401",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 8247,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 1368,
+          "dt_native": 10.0
+        },
+        "M2": {
+          "n_raw": 1368,
+          "dt_native": 10.0
+        }
+      },
+      "audit": {
+        "tested": 374,
+        "pn_pass": 8,
+        "both_pass": 8
+      },
+      "n_events": 2,
+      "top_events": [
+        {
+          "t_start": 193831768.85,
+          "duration": 300.0,
+          "grid": 100.0,
+          "depth_pn": 0.9725,
+          "sigma_pn": 60.63,
+          "n_cams": 3,
+          "confirming_mos": {
+            "M1": [
+              0.9691,
+              35.14
+            ],
+            "M2": [
+              0.9444,
+              32.75
+            ]
+          },
+          "best_mos": "M1",
+          "depth_mos": 0.9691,
+          "sigma_mos": 35.14,
+          "r_pre": 9.42624,
+          "r_post": 11.33171,
+          "r_dip": 0.25912,
+          "med_out": 11.37061,
+          "sigma_out_rms": 0.2296,
+          "Z_red": 6.39,
+          "fracexp_min": 0.831,
+          "backv_ratio_max": 0.594,
+          "depth_soft": 0.9652,
+          "depth_hard": 0.9863,
+          "HR_base": -0.3101,
+          "HR_dip": -0.6567,
+          "delta_HR": -0.3466,
+          "err_delta_HR": 0.1122
+        },
+        {
+          "t_start": 193839893.85,
+          "duration": 600.0,
+          "grid": 250.0,
+          "depth_pn": 0.5221,
+          "sigma_pn": 31.03,
+          "n_cams": 3,
+          "confirming_mos": {
+            "M1": [
+              0.4911,
+              16.65
+            ],
+            "M2": [
+              0.4919,
+              16.85
+            ]
+          },
+          "best_mos": "M2",
+          "depth_mos": 0.4919,
+          "sigma_mos": 16.85,
+          "r_pre": 10.05999,
+          "r_post": 8.0744,
+          "r_dip": 3.8586,
+          "med_out": 11.49433,
+          "sigma_out_rms": 0.2356,
+          "Z_red": 3.35,
+          "fracexp_min": 0.825,
+          "backv_ratio_max": 1.488,
+          "depth_soft": 0.6478,
+          "depth_hard": 0.3146,
+          "HR_base": -0.2451,
+          "HR_dip": 0.0825,
+          "delta_HR": 0.3276,
+          "err_delta_HR": 0.0272
+        }
+      ]
+    },
+    {
+      "label": "M51_5XMM J132952.6+471145",
+      "obs_id": "0824450901",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 51208,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 2554,
+          "dt_native": 30.0
+        },
+        "M2": {
+          "n_raw": 2554,
+          "dt_native": 30.0
+        }
+      },
+      "audit": {
+        "tested": 2829,
+        "pn_pass": 0,
+        "both_pass": 0
+      },
+      "n_events": 0,
+      "top_events": []
+    },
+    {
+      "label": "M51_5XMM J132952.6+471145",
+      "obs_id": "0852030101",
+      "pps_srcnum": 1,
+      "cams": {
+        "PN": {
+          "n_raw": 47931,
+          "dt_native": 1.46
+        },
+        "M1": {
+          "n_raw": 2343,
+          "dt_native": 30.0
+        },
+        "M2": {
+          "n_raw": 2347,
+          "dt_native": 30.0
+        }
+      },
+      "audit": {
+        "tested": 2568,
+        "pn_pass": 0,
+        "both_pass": 0
+      },
+      "n_events": 0,
+      "top_events": []
+    }
+  ]
+}
